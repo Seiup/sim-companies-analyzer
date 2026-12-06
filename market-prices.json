@@ -3,7 +3,7 @@
   "source": "SimcoTools market VWAP",
   "sourceUrl": "https://api.simcotools.com/v1/realms/0/market/vwaps",
   "priceType": "daily-vwap",
-  "retrievedAt": "2026-12-05T14:27:30.889Z",
+  "retrievedAt": "2026-12-06T14:29:26.161Z",
   "note": "Quality-specific daily market averages. This is not a live order-book quote.",
   "prices": [
     {
@@ -765,13 +765,6 @@
     {
       "resourceId": 121,
       "name": "Bread",
-      "quality": 9,
-      "price": 276,
-      "observedAt": "2026-11-28T00:00:00Z"
-    },
-    {
-      "resourceId": 121,
-      "name": "Bread",
       "quality": 10,
       "price": 244,
       "observedAt": "2026-12-04T00:00:00Z"
@@ -845,13 +838,6 @@
       "quality": 6,
       "price": 3.5,
       "observedAt": "2026-12-03T00:00:00Z"
-    },
-    {
-      "resourceId": 102,
-      "name": "Bricks",
-      "quality": 7,
-      "price": 2.9317207,
-      "observedAt": "2026-11-28T00:00:00Z"
     },
     {
       "resourceId": 102,
@@ -1617,27 +1603,6 @@
       "observedAt": "2026-12-04T00:00:00Z"
     },
     {
-      "resourceId": 104,
-      "name": "Clay",
-      "quality": 4,
-      "price": 1.3780301,
-      "observedAt": "2026-11-28T00:00:00Z"
-    },
-    {
-      "resourceId": 104,
-      "name": "Clay",
-      "quality": 8,
-      "price": 1.29,
-      "observedAt": "2026-11-28T00:00:00Z"
-    },
-    {
-      "resourceId": 104,
-      "name": "Clay",
-      "quality": 9,
-      "price": 1.3500667,
-      "observedAt": "2026-11-28T00:00:00Z"
-    },
-    {
       "resourceId": 81,
       "name": "Cockpit",
       "quality": 0,
@@ -1769,13 +1734,6 @@
       "quality": 8,
       "price": 2840,
       "observedAt": "2026-12-03T00:00:00Z"
-    },
-    {
-      "resourceId": 132,
-      "name": "Cocktails",
-      "quality": 9,
-      "price": 3500,
-      "observedAt": "2026-11-28T00:00:00Z"
     },
     {
       "resourceId": 132,
@@ -1920,13 +1878,6 @@
     {
       "resourceId": 118,
       "name": "Coffee beans",
-      "quality": 9,
-      "price": 2.35,
-      "observedAt": "2026-11-28T00:00:00Z"
-    },
-    {
-      "resourceId": 118,
-      "name": "Coffee beans",
       "quality": 10,
       "price": 2.4435456,
       "observedAt": "2026-12-04T00:00:00Z"
@@ -1937,13 +1888,6 @@
       "quality": 11,
       "price": 2.4977324,
       "observedAt": "2026-12-04T00:00:00Z"
-    },
-    {
-      "resourceId": 118,
-      "name": "Coffee beans",
-      "quality": 12,
-      "price": 3.5,
-      "observedAt": "2026-11-28T00:00:00Z"
     },
     {
       "resourceId": 119,
@@ -2595,13 +2539,6 @@
       "quality": 7,
       "price": 28,
       "observedAt": "2026-11-30T00:00:00Z"
-    },
-    {
-      "resourceId": 62,
-      "name": "Dress",
-      "quality": 11,
-      "price": 22.75,
-      "observedAt": "2026-11-28T00:00:00Z"
     },
     {
       "resourceId": 151,
@@ -3892,13 +3829,6 @@
       "observedAt": "2026-12-03T00:00:00Z"
     },
     {
-      "resourceId": 6,
-      "name": "Grain",
-      "quality": 12,
-      "price": 2.5,
-      "observedAt": "2026-11-28T00:00:00Z"
-    },
-    {
       "resourceId": 5,
       "name": "Grapes",
       "quality": 0,
@@ -4933,13 +4863,6 @@
       "quality": 5,
       "price": 839.96515,
       "observedAt": "2026-12-04T00:00:00Z"
-    },
-    {
-      "resourceId": 70,
-      "name": "Luxury watch",
-      "quality": 6,
-      "price": 970,
-      "observedAt": "2026-11-28T00:00:00Z"
     },
     {
       "resourceId": 70,
@@ -6447,13 +6370,6 @@
       "observedAt": "2026-12-03T00:00:00Z"
     },
     {
-      "resourceId": 152,
-      "name": "Ramadan sweets",
-      "quality": 5,
-      "price": 220,
-      "observedAt": "2026-11-28T00:00:00Z"
-    },
-    {
       "resourceId": 145,
       "name": "Recipes",
       "quality": 0,
@@ -7037,13 +6953,6 @@
     {
       "resourceId": 8,
       "name": "Sausages",
-      "quality": 5,
-      "price": 14.638163,
-      "observedAt": "2026-11-28T00:00:00Z"
-    },
-    {
-      "resourceId": 8,
-      "name": "Sausages",
       "quality": 6,
       "price": 13.3,
       "observedAt": "2026-12-04T00:00:00Z"
@@ -7520,13 +7429,6 @@
     {
       "resourceId": 7,
       "name": "Steak",
-      "quality": 9,
-      "price": 65,
-      "observedAt": "2026-11-28T00:00:00Z"
-    },
-    {
-      "resourceId": 7,
-      "name": "Steak",
       "quality": 10,
       "price": 54.50472,
       "observedAt": "2026-11-29T00:00:00Z"
@@ -7653,13 +7555,6 @@
     {
       "resourceId": 63,
       "name": "Stiletto Heel",
-      "quality": 7,
-      "price": 37.85737,
-      "observedAt": "2026-11-28T00:00:00Z"
-    },
-    {
-      "resourceId": 63,
-      "name": "Stiletto Heel",
       "quality": 8,
       "price": 45,
       "observedAt": "2026-11-29T00:00:00Z"
@@ -7719,13 +7614,6 @@
       "quality": 7,
       "price": 25,
       "observedAt": "2026-12-03T00:00:00Z"
-    },
-    {
-      "resourceId": 135,
-      "name": "Sugar",
-      "quality": 8,
-      "price": 29.965445,
-      "observedAt": "2026-11-28T00:00:00Z"
     },
     {
       "resourceId": 135,
@@ -7796,13 +7684,6 @@
       "quality": 6,
       "price": 3.25,
       "observedAt": "2026-12-03T00:00:00Z"
-    },
-    {
-      "resourceId": 72,
-      "name": "Sugarcane",
-      "quality": 7,
-      "price": 4.45,
-      "observedAt": "2026-11-28T00:00:00Z"
     },
     {
       "resourceId": 72,
