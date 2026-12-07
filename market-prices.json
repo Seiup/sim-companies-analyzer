@@ -3,57 +3,57 @@
   "source": "SimcoTools market VWAP",
   "sourceUrl": "https://api.simcotools.com/v1/realms/0/market/vwaps",
   "priceType": "daily-vwap",
-  "retrievedAt": "2026-12-06T14:29:26.161Z",
+  "retrievedAt": "2026-12-07T17:10:30.060Z",
   "note": "Quality-specific daily market averages. This is not a live order-book quote.",
   "prices": [
     {
       "resourceId": 100,
       "name": "Aerospace research",
       "quality": 0,
-      "price": 136.47855,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 135.2507,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 18,
       "name": "Aluminium",
       "quality": 0,
-      "price": 20.672035,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 20.842978,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 18,
       "name": "Aluminium",
       "quality": 1,
-      "price": 21.60834,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 21.150785,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 18,
       "name": "Aluminium",
       "quality": 2,
-      "price": 21.717918,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 21.382477,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 18,
       "name": "Aluminium",
       "quality": 3,
-      "price": 21.850895,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 21.35375,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 18,
       "name": "Aluminium",
       "quality": 4,
-      "price": 22.049583,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 21.91788,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 18,
       "name": "Aluminium",
       "quality": 5,
-      "price": 22.573883,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 22.23428,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 18,
@@ -73,8 +73,8 @@
       "resourceId": 18,
       "name": "Aluminium",
       "quality": 8,
-      "price": 23.263088,
-      "observedAt": "2026-12-03T00:00:00Z"
+      "price": 22.488314,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 18,
@@ -94,43 +94,43 @@
       "resourceId": 125,
       "name": "Apple cider",
       "quality": 0,
-      "price": 26.77535,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 28.01716,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 125,
       "name": "Apple cider",
       "quality": 1,
-      "price": 27.017708,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 27.434862,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 125,
       "name": "Apple cider",
       "quality": 2,
-      "price": 28.451464,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 29.901842,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 125,
       "name": "Apple cider",
       "quality": 3,
-      "price": 35.453957,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 33.454414,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 125,
       "name": "Apple cider",
       "quality": 4,
-      "price": 38,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 35.361362,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 125,
       "name": "Apple cider",
       "quality": 5,
-      "price": 39.622303,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 37.982937,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 125,
@@ -143,22 +143,22 @@
       "resourceId": 125,
       "name": "Apple cider",
       "quality": 7,
-      "price": 40.785366,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 39.896957,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 125,
       "name": "Apple cider",
       "quality": 8,
-      "price": 43.79607,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 43.75,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 125,
       "name": "Apple cider",
       "quality": 9,
-      "price": 50.2973,
-      "observedAt": "2026-12-03T00:00:00Z"
+      "price": 49.59549,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 125,
@@ -171,15 +171,15 @@
       "resourceId": 125,
       "name": "Apple cider",
       "quality": 11,
-      "price": 55,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 50,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 125,
       "name": "Apple cider",
       "quality": 12,
-      "price": 58.526318,
-      "observedAt": "2026-12-03T00:00:00Z"
+      "price": 52.107697,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 154,
@@ -192,22 +192,22 @@
       "resourceId": 123,
       "name": "Apple pie",
       "quality": 0,
-      "price": 291.63132,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 290,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 123,
       "name": "Apple pie",
       "quality": 1,
-      "price": 286.8501,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 292,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 123,
       "name": "Apple pie",
       "quality": 2,
-      "price": 291.23477,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 291.2687,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 123,
@@ -227,8 +227,8 @@
       "resourceId": 123,
       "name": "Apple pie",
       "quality": 5,
-      "price": 298,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 300,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 123,
@@ -248,57 +248,57 @@
       "resourceId": 123,
       "name": "Apple pie",
       "quality": 8,
-      "price": 312.0396,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 330,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 123,
       "name": "Apple pie",
       "quality": 9,
-      "price": 323.23096,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 321.09863,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 123,
       "name": "Apple pie",
       "quality": 12,
-      "price": 488,
-      "observedAt": "2026-12-03T00:00:00Z"
+      "price": 416,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 3,
       "name": "Apples",
       "quality": 0,
-      "price": 2.68189,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 2.7572298,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 3,
       "name": "Apples",
       "quality": 1,
-      "price": 2.6985955,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 2.728577,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 3,
       "name": "Apples",
       "quality": 2,
-      "price": 2.7676568,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 2.9212563,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 3,
       "name": "Apples",
       "quality": 3,
-      "price": 3.95,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 3.1660933,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 3,
       "name": "Apples",
       "quality": 4,
-      "price": 3.907613,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 3.4025438,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 3,
@@ -311,43 +311,43 @@
       "resourceId": 3,
       "name": "Apples",
       "quality": 6,
-      "price": 4.35,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 4.4,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 3,
       "name": "Apples",
       "quality": 7,
-      "price": 4.55,
-      "observedAt": "2026-12-03T00:00:00Z"
+      "price": 4.402494,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 3,
       "name": "Apples",
       "quality": 8,
-      "price": 4.7,
-      "observedAt": "2026-12-03T00:00:00Z"
+      "price": 4.45,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 3,
       "name": "Apples",
       "quality": 10,
-      "price": 5.6,
-      "observedAt": "2026-12-02T00:00:00Z"
+      "price": 4.5,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 3,
       "name": "Apples",
       "quality": 11,
-      "price": 5.74,
-      "observedAt": "2026-12-03T00:00:00Z"
+      "price": 4.498309,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 82,
       "name": "Attitude control",
       "quality": 0,
-      "price": 1679.6875,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 1669.0476,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 82,
@@ -360,22 +360,22 @@
       "resourceId": 82,
       "name": "Attitude control",
       "quality": 2,
-      "price": 1752.3042,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 1693.8182,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 82,
       "name": "Attitude control",
       "quality": 3,
-      "price": 1691.8906,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 1805,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 82,
       "name": "Attitude control",
       "quality": 4,
-      "price": 1938.1069,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 1902.3148,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 82,
@@ -388,8 +388,8 @@
       "resourceId": 82,
       "name": "Attitude control",
       "quality": 6,
-      "price": 2073.0164,
-      "observedAt": "2026-12-03T00:00:00Z"
+      "price": 2040,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 82,
@@ -416,64 +416,64 @@
       "resourceId": 58,
       "name": "Automotive research",
       "quality": 0,
-      "price": 153.34024,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 149.53151,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 50,
       "name": "Basic interior",
       "quality": 0,
-      "price": 334.9617,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 332,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 50,
       "name": "Basic interior",
       "quality": 1,
-      "price": 336.77536,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 335.1933,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 50,
       "name": "Basic interior",
       "quality": 2,
-      "price": 338.91043,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 337.9953,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 50,
       "name": "Basic interior",
       "quality": 3,
-      "price": 348,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 348.07092,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 50,
       "name": "Basic interior",
       "quality": 4,
-      "price": 352,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 348.7718,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 50,
       "name": "Basic interior",
       "quality": 5,
-      "price": 348.87387,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 351.11072,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 50,
       "name": "Basic interior",
       "quality": 6,
-      "price": 351.71606,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 354,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 50,
       "name": "Basic interior",
       "quality": 7,
-      "price": 360,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 356,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 50,
@@ -507,50 +507,50 @@
       "resourceId": 22,
       "name": "Batteries",
       "quality": 0,
-      "price": 93.76715,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 94.35045,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 22,
       "name": "Batteries",
       "quality": 1,
-      "price": 93.910675,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 94.26335,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 22,
       "name": "Batteries",
       "quality": 2,
-      "price": 94.4058,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 94.89991,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 22,
       "name": "Batteries",
       "quality": 3,
-      "price": 94.915016,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 95.30406,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 22,
       "name": "Batteries",
       "quality": 4,
-      "price": 95.14906,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 95.85067,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 22,
       "name": "Batteries",
       "quality": 5,
-      "price": 95.812675,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 95.417145,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 22,
       "name": "Batteries",
       "quality": 6,
-      "price": 96.09804,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 96.31363,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 22,
@@ -591,43 +591,43 @@
       "resourceId": 15,
       "name": "Bauxite",
       "quality": 0,
-      "price": 10.904668,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 10.813652,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 15,
       "name": "Bauxite",
       "quality": 1,
-      "price": 11.026685,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 10.840868,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 15,
       "name": "Bauxite",
       "quality": 2,
-      "price": 11.15762,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 11.085378,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 15,
       "name": "Bauxite",
       "quality": 3,
-      "price": 11.148323,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 11.188867,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 15,
       "name": "Bauxite",
       "quality": 4,
-      "price": 12.651612,
-      "observedAt": "2026-12-03T00:00:00Z"
+      "price": 12.7,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 15,
       "name": "Bauxite",
       "quality": 5,
-      "price": 11.300351,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 13.4,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 15,
@@ -639,58 +639,51 @@
     {
       "resourceId": 15,
       "name": "Bauxite",
-      "quality": 7,
-      "price": 10.855999,
-      "observedAt": "2026-11-29T00:00:00Z"
-    },
-    {
-      "resourceId": 15,
-      "name": "Bauxite",
       "quality": 8,
-      "price": 11.5,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 12.5,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 15,
       "name": "Bauxite",
       "quality": 10,
-      "price": 12.978068,
-      "observedAt": "2026-12-03T00:00:00Z"
+      "price": 13.5,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 107,
       "name": "Beams",
       "quality": 0,
-      "price": 24.674673,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 24.15961,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 107,
       "name": "Beams",
       "quality": 1,
-      "price": 24.925442,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 24.238157,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 107,
       "name": "Beams",
       "quality": 2,
-      "price": 24.585928,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 24.417807,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 107,
       "name": "Beams",
       "quality": 3,
-      "price": 25.297134,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 24.456419,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 107,
       "name": "Beams",
       "quality": 4,
-      "price": 24.84272,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 24.382008,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 107,
@@ -703,36 +696,36 @@
       "resourceId": 121,
       "name": "Bread",
       "quality": 0,
-      "price": 174.90816,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 157.76433,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 121,
       "name": "Bread",
       "quality": 1,
-      "price": 180,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 192.12097,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 121,
       "name": "Bread",
       "quality": 2,
-      "price": 197,
-      "observedAt": "2026-12-03T00:00:00Z"
+      "price": 193.03783,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 121,
       "name": "Bread",
       "quality": 3,
-      "price": 202.6369,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 193.95987,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 121,
       "name": "Bread",
       "quality": 4,
-      "price": 214,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 200.90796,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 121,
@@ -745,8 +738,8 @@
       "resourceId": 121,
       "name": "Bread",
       "quality": 6,
-      "price": 215.1202,
-      "observedAt": "2026-12-03T00:00:00Z"
+      "price": 216,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 121,
@@ -765,72 +758,79 @@
     {
       "resourceId": 121,
       "name": "Bread",
+      "quality": 9,
+      "price": 226,
+      "observedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "resourceId": 121,
+      "name": "Bread",
       "quality": 10,
-      "price": 244,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 246,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 121,
       "name": "Bread",
       "quality": 11,
-      "price": 250.1079,
-      "observedAt": "2026-12-03T00:00:00Z"
+      "price": 250,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 121,
       "name": "Bread",
       "quality": 12,
-      "price": 297.94537,
-      "observedAt": "2026-12-03T00:00:00Z"
+      "price": 291.6,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 33,
       "name": "Breeding research",
       "quality": 0,
-      "price": 133.63364,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 126.43951,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 102,
       "name": "Bricks",
       "quality": 0,
-      "price": 2.8259149,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 2.8287783,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 102,
       "name": "Bricks",
       "quality": 1,
-      "price": 2.8636258,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 2.9605293,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 102,
       "name": "Bricks",
       "quality": 2,
-      "price": 2.8276658,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 2.9037766,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 102,
       "name": "Bricks",
       "quality": 3,
-      "price": 2.9291053,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 2.9516175,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 102,
       "name": "Bricks",
       "quality": 4,
-      "price": 3.0063274,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 2.921287,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 102,
       "name": "Bricks",
       "quality": 5,
-      "price": 2.9794388,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 3.107724,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 102,
@@ -857,92 +857,92 @@
       "resourceId": 112,
       "name": "Bulldozer",
       "quality": 0,
-      "price": 2299.1228,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 2268.086,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 112,
       "name": "Bulldozer",
       "quality": 1,
-      "price": 2304.3135,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 2290,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 112,
       "name": "Bulldozer",
       "quality": 2,
-      "price": 2303.802,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 2291.5215,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 112,
       "name": "Bulldozer",
       "quality": 3,
-      "price": 2301.951,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 2310,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 112,
       "name": "Bulldozer",
       "quality": 4,
-      "price": 2320,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 2310,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 134,
       "name": "Butter",
       "quality": 0,
-      "price": 53.421932,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 59.092278,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 134,
       "name": "Butter",
       "quality": 1,
-      "price": 51.500122,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 59.808006,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 134,
       "name": "Butter",
       "quality": 2,
-      "price": 54.57143,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 60.78641,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 134,
       "name": "Butter",
       "quality": 3,
-      "price": 55.45071,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 62.153652,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 134,
       "name": "Butter",
       "quality": 4,
-      "price": 57.499756,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 64.23581,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 134,
       "name": "Butter",
       "quality": 5,
-      "price": 64.96283,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 64.893974,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 134,
       "name": "Butter",
       "quality": 6,
-      "price": 67.96878,
-      "observedAt": "2026-12-03T00:00:00Z"
+      "price": 65.5,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 134,
       "name": "Butter",
       "quality": 7,
-      "price": 69.01729,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 69,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 134,
@@ -962,8 +962,8 @@
       "resourceId": 134,
       "name": "Butter",
       "quality": 10,
-      "price": 82.5,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 75,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 134,
@@ -976,43 +976,43 @@
       "resourceId": 134,
       "name": "Butter",
       "quality": 12,
-      "price": 84.13051,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 100,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 51,
       "name": "Car body",
       "quality": 0,
-      "price": 783.31464,
-      "observedAt": "2026-12-03T00:00:00Z"
+      "price": 783.8286,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 51,
       "name": "Car body",
       "quality": 1,
-      "price": 807.9198,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 775.87067,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 51,
       "name": "Car body",
       "quality": 2,
-      "price": 814.4953,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 791.07526,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 51,
       "name": "Car body",
       "quality": 3,
-      "price": 815.4317,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 800.01215,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 51,
       "name": "Car body",
       "quality": 4,
-      "price": 836.4312,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 816.65137,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 51,
@@ -1033,7 +1033,7 @@
       "name": "Car body",
       "quality": 7,
       "price": 950,
-      "observedAt": "2026-12-01T00:00:00Z"
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 51,
@@ -1046,43 +1046,43 @@
       "resourceId": 76,
       "name": "Carbon composite",
       "quality": 0,
-      "price": 65.32731,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 67.38336,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 76,
       "name": "Carbon composite",
       "quality": 1,
-      "price": 65.558044,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 66.04826,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 76,
       "name": "Carbon composite",
       "quality": 2,
-      "price": 66.064995,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 67.49051,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 76,
       "name": "Carbon composite",
       "quality": 3,
-      "price": 66.733955,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 68.65959,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 76,
       "name": "Carbon composite",
       "quality": 4,
-      "price": 68.18465,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 71.76774,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 76,
       "name": "Carbon composite",
       "quality": 5,
-      "price": 73.67769,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 74.28893,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 76,
@@ -1130,50 +1130,50 @@
       "resourceId": 75,
       "name": "Carbon fibers",
       "quality": 0,
-      "price": 6.8587956,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 6.7028227,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 75,
       "name": "Carbon fibers",
       "quality": 1,
-      "price": 6.9243197,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 6.854791,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 75,
       "name": "Carbon fibers",
       "quality": 2,
-      "price": 7.1966734,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 6.994566,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 75,
       "name": "Carbon fibers",
       "quality": 3,
-      "price": 7.3149447,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 7.212396,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 75,
       "name": "Carbon fibers",
       "quality": 4,
-      "price": 7.3390603,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 7.3086786,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 75,
       "name": "Carbon fibers",
       "quality": 5,
-      "price": 7.530692,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 7.9,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 75,
       "name": "Carbon fibers",
       "quality": 6,
-      "price": 7.6,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 8.3,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 75,
@@ -1186,8 +1186,8 @@
       "resourceId": 75,
       "name": "Carbon fibers",
       "quality": 8,
-      "price": 7.5,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 8.309917,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 75,
@@ -1214,36 +1214,36 @@
       "resourceId": 103,
       "name": "Cement",
       "quality": 0,
-      "price": 7.1158147,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 7.225005,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 103,
       "name": "Cement",
       "quality": 1,
-      "price": 7.2195997,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 7.187952,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 103,
       "name": "Cement",
       "quality": 2,
-      "price": 7.3953266,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 7.2449956,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 103,
       "name": "Cement",
       "quality": 3,
-      "price": 7.6172,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 7.4634495,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 103,
       "name": "Cement",
       "quality": 4,
-      "price": 7.7134333,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 7.3217983,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 103,
@@ -1256,8 +1256,8 @@
       "resourceId": 103,
       "name": "Cement",
       "quality": 6,
-      "price": 8.3,
-      "observedAt": "2026-12-03T00:00:00Z"
+      "price": 8.278195,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 103,
@@ -1291,50 +1291,50 @@
       "resourceId": 103,
       "name": "Cement",
       "quality": 11,
-      "price": 8.8,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 8.9,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 122,
       "name": "Cheese",
       "quality": 0,
-      "price": 127.71683,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 126.98508,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 122,
       "name": "Cheese",
       "quality": 1,
-      "price": 129.62228,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 129.88766,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 122,
       "name": "Cheese",
       "quality": 2,
-      "price": 129.9023,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 131.56676,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 122,
       "name": "Cheese",
       "quality": 3,
-      "price": 136,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 134.24704,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 122,
       "name": "Cheese",
       "quality": 4,
-      "price": 138.88461,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 135.01743,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 122,
       "name": "Cheese",
       "quality": 5,
-      "price": 139.3914,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 138,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 122,
@@ -1347,15 +1347,15 @@
       "resourceId": 122,
       "name": "Cheese",
       "quality": 7,
-      "price": 143.79575,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 136.02866,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 122,
       "name": "Cheese",
       "quality": 8,
-      "price": 149.31339,
-      "observedAt": "2026-12-03T00:00:00Z"
+      "price": 140.06686,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 122,
@@ -1375,71 +1375,71 @@
       "resourceId": 122,
       "name": "Cheese",
       "quality": 11,
-      "price": 180.04866,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 171,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 122,
       "name": "Cheese",
       "quality": 12,
-      "price": 216,
-      "observedAt": "2026-12-03T00:00:00Z"
+      "price": 172.00067,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 17,
       "name": "Chemicals",
       "quality": 0,
-      "price": 16.79059,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 16.83749,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 17,
       "name": "Chemicals",
       "quality": 1,
-      "price": 16.927935,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 16.833086,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 17,
       "name": "Chemicals",
       "quality": 2,
-      "price": 16.953892,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 16.889765,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 17,
       "name": "Chemicals",
       "quality": 3,
-      "price": 17.100357,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 16.930014,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 17,
       "name": "Chemicals",
       "quality": 4,
-      "price": 17.18819,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 17.03118,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 17,
       "name": "Chemicals",
       "quality": 5,
-      "price": 17.310574,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 17.163702,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 17,
       "name": "Chemicals",
       "quality": 6,
-      "price": 17.811577,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 17.2,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 17,
       "name": "Chemicals",
       "quality": 7,
-      "price": 18,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 17.3,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 17,
@@ -1452,8 +1452,8 @@
       "resourceId": 17,
       "name": "Chemicals",
       "quality": 9,
-      "price": 19.749857,
-      "observedAt": "2026-12-03T00:00:00Z"
+      "price": 18.2,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 17,
@@ -1480,43 +1480,43 @@
       "resourceId": 34,
       "name": "Chemistry research",
       "quality": 0,
-      "price": 119.76626,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 114.15206,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 140,
       "name": "Chocolate",
       "quality": 0,
-      "price": 250.28513,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 253.40074,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 140,
       "name": "Chocolate",
       "quality": 1,
-      "price": 248.40567,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 253.8806,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 140,
       "name": "Chocolate",
       "quality": 2,
-      "price": 253.38095,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 258,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 140,
       "name": "Chocolate",
       "quality": 3,
-      "price": 254.85715,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 262.55057,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 140,
       "name": "Chocolate",
       "quality": 4,
-      "price": 254.10464,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 260,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 140,
@@ -1536,8 +1536,8 @@
       "resourceId": 140,
       "name": "Chocolate",
       "quality": 9,
-      "price": 900,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 1000,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 140,
@@ -1578,78 +1578,92 @@
       "resourceId": 104,
       "name": "Clay",
       "quality": 0,
-      "price": 1.0911835,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 1.0884336,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 104,
       "name": "Clay",
       "quality": 1,
-      "price": 1.13,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 1.0902363,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 104,
       "name": "Clay",
       "quality": 2,
-      "price": 1.1350613,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 1.1067456,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 104,
       "name": "Clay",
       "quality": 3,
-      "price": 1.1724066,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 1.1372255,
+      "observedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "resourceId": 104,
+      "name": "Clay",
+      "quality": 4,
+      "price": 1.14,
+      "observedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "resourceId": 104,
+      "name": "Clay",
+      "quality": 5,
+      "price": 1.15,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 81,
       "name": "Cockpit",
       "quality": 0,
-      "price": 5360.547,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 5441.1763,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 81,
       "name": "Cockpit",
       "quality": 1,
-      "price": 5425,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 5499.107,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 81,
       "name": "Cockpit",
       "quality": 2,
-      "price": 5478.5903,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 5527.539,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 81,
       "name": "Cockpit",
       "quality": 3,
-      "price": 5761.5854,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 5754.352,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 81,
       "name": "Cockpit",
       "quality": 4,
-      "price": 5739.845,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 5778.736,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 81,
       "name": "Cockpit",
       "quality": 5,
-      "price": 5611.2207,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 6124.062,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 81,
       "name": "Cockpit",
       "quality": 6,
-      "price": 6000,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 6318.1323,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 81,
@@ -1676,8 +1690,8 @@
       "resourceId": 132,
       "name": "Cocktails",
       "quality": 0,
-      "price": 2340.3174,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 2250,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 132,
@@ -1704,8 +1718,8 @@
       "resourceId": 132,
       "name": "Cocktails",
       "quality": 4,
-      "price": 2888.4297,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 2772.5,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 132,
@@ -1745,6 +1759,13 @@
     {
       "resourceId": 132,
       "name": "Cocktails",
+      "quality": 11,
+      "price": 3470,
+      "observedAt": "2026-12-06T00:00:00Z"
+    },
+    {
+      "resourceId": 132,
+      "name": "Cocktails",
       "quality": 12,
       "price": 3883,
       "observedAt": "2026-12-02T00:00:00Z"
@@ -1753,36 +1774,36 @@
       "resourceId": 136,
       "name": "Cocoa",
       "quality": 0,
-      "price": 1.9310844,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 2.0374467,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 136,
       "name": "Cocoa",
       "quality": 1,
-      "price": 2.45,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 2.064912,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 136,
       "name": "Cocoa",
       "quality": 2,
-      "price": 2.6538615,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 2.1522133,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 136,
       "name": "Cocoa",
       "quality": 3,
-      "price": 2.9378476,
-      "observedAt": "2026-12-03T00:00:00Z"
+      "price": 2.2,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 136,
       "name": "Cocoa",
       "quality": 4,
-      "price": 3.2,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 2.2468965,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 136,
@@ -1816,29 +1837,29 @@
       "resourceId": 118,
       "name": "Coffee beans",
       "quality": 0,
-      "price": 0.8691193,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 0.8377595,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 118,
       "name": "Coffee beans",
       "quality": 1,
-      "price": 0.87494534,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 0.87477875,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 118,
       "name": "Coffee beans",
       "quality": 2,
-      "price": 0.882943,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 0.8979803,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 118,
       "name": "Coffee beans",
       "quality": 3,
-      "price": 0.96913004,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 0.9323464,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 118,
@@ -1851,8 +1872,8 @@
       "resourceId": 118,
       "name": "Coffee beans",
       "quality": 5,
-      "price": 1.3842283,
-      "observedAt": "2026-12-03T00:00:00Z"
+      "price": 1.35,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 118,
@@ -1879,57 +1900,57 @@
       "resourceId": 118,
       "name": "Coffee beans",
       "quality": 10,
-      "price": 2.4435456,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 2.15,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 118,
       "name": "Coffee beans",
       "quality": 11,
-      "price": 2.4977324,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 2.15,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 119,
       "name": "Coffee powder",
       "quality": 0,
-      "price": 32.300175,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 32.588512,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 119,
       "name": "Coffee powder",
       "quality": 1,
-      "price": 32.82349,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 33.00116,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 119,
       "name": "Coffee powder",
       "quality": 2,
-      "price": 34.102745,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 33.16433,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 119,
       "name": "Coffee powder",
       "quality": 3,
-      "price": 35.385242,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 34.815044,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 119,
       "name": "Coffee powder",
       "quality": 4,
-      "price": 47.38692,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 43.47539,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 119,
       "name": "Coffee powder",
       "quality": 5,
-      "price": 48.881027,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 48.655205,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 119,
@@ -1942,22 +1963,22 @@
       "resourceId": 119,
       "name": "Coffee powder",
       "quality": 7,
-      "price": 54.5,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 49.3125,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 119,
       "name": "Coffee powder",
       "quality": 8,
-      "price": 57.349064,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 55.5,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 119,
       "name": "Coffee powder",
       "quality": 9,
-      "price": 60,
-      "observedAt": "2026-12-03T00:00:00Z"
+      "price": 56.75,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 119,
@@ -1970,64 +1991,64 @@
       "resourceId": 119,
       "name": "Coffee powder",
       "quality": 11,
-      "price": 65,
-      "observedAt": "2026-12-03T00:00:00Z"
+      "price": 63,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 119,
       "name": "Coffee powder",
       "quality": 12,
-      "price": 65,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 63.5,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 52,
       "name": "Combustion engine",
       "quality": 0,
-      "price": 645.35913,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 630.1473,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 52,
       "name": "Combustion engine",
       "quality": 1,
-      "price": 646.34015,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 637.4019,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 52,
       "name": "Combustion engine",
       "quality": 2,
-      "price": 650.58844,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 644.4516,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 52,
       "name": "Combustion engine",
       "quality": 3,
-      "price": 658.7896,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 644.9857,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 52,
       "name": "Combustion engine",
       "quality": 4,
-      "price": 650.5163,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 645,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 52,
       "name": "Combustion engine",
       "quality": 5,
-      "price": 671.3849,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 650.09283,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 52,
       "name": "Combustion engine",
       "quality": 6,
-      "price": 699.4186,
-      "observedAt": "2026-12-03T00:00:00Z"
+      "price": 690,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 52,
@@ -2047,43 +2068,43 @@
       "resourceId": 111,
       "name": "Construction units",
       "quality": 0,
-      "price": 2856.663,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 2888.1238,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 40,
       "name": "Cotton",
       "quality": 0,
-      "price": 1.8412955,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 1.7992815,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 40,
       "name": "Cotton",
       "quality": 1,
-      "price": 1.8698907,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 1.8577449,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 40,
       "name": "Cotton",
       "quality": 2,
-      "price": 1.997044,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 1.9146477,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 40,
       "name": "Cotton",
       "quality": 3,
-      "price": 2.0325975,
-      "observedAt": "2026-12-03T00:00:00Z"
+      "price": 1.9984223,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 40,
       "name": "Cotton",
       "quality": 4,
-      "price": 1.9891887,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 2.0471966,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 40,
@@ -2109,13 +2130,6 @@
     {
       "resourceId": 40,
       "name": "Cotton",
-      "quality": 8,
-      "price": 2.5,
-      "observedAt": "2026-11-29T00:00:00Z"
-    },
-    {
-      "resourceId": 40,
-      "name": "Cotton",
       "quality": 9,
       "price": 2.7279565,
       "observedAt": "2026-12-04T00:00:00Z"
@@ -2124,43 +2138,43 @@
       "resourceId": 115,
       "name": "Cows",
       "quality": 0,
-      "price": 131.08124,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 131.96193,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 115,
       "name": "Cows",
       "quality": 1,
-      "price": 136.87804,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 136.92435,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 115,
       "name": "Cows",
       "quality": 2,
-      "price": 141.25116,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 141.64647,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 115,
       "name": "Cows",
       "quality": 3,
-      "price": 144.50504,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 143.61613,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 115,
       "name": "Cows",
       "quality": 4,
-      "price": 148.74437,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 150.26724,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 115,
       "name": "Cows",
       "quality": 5,
-      "price": 154.24126,
-      "observedAt": "2026-12-03T00:00:00Z"
+      "price": 151.57286,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 115,
@@ -2168,13 +2182,6 @@
       "quality": 6,
       "price": 152,
       "observedAt": "2026-12-04T00:00:00Z"
-    },
-    {
-      "resourceId": 115,
-      "name": "Cows",
-      "quality": 9,
-      "price": 230,
-      "observedAt": "2026-11-29T00:00:00Z"
     },
     {
       "resourceId": 155,
@@ -2201,57 +2208,57 @@
       "resourceId": 10,
       "name": "Crude oil",
       "quality": 0,
-      "price": 32.126266,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 31.283997,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 10,
       "name": "Crude oil",
       "quality": 1,
-      "price": 32.548748,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 31.819956,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 10,
       "name": "Crude oil",
       "quality": 2,
-      "price": 32.678883,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 32.01588,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 10,
       "name": "Crude oil",
       "quality": 3,
-      "price": 32.990387,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 32.390938,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 10,
       "name": "Crude oil",
       "quality": 4,
-      "price": 33.070023,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 33.18984,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 10,
       "name": "Crude oil",
       "quality": 5,
-      "price": 33.18142,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 33.352657,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 10,
       "name": "Crude oil",
       "quality": 6,
-      "price": 33.524986,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 34.75,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 10,
       "name": "Crude oil",
       "quality": 7,
-      "price": 33.8801,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 34.66328,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 10,
@@ -2271,8 +2278,8 @@
       "resourceId": 10,
       "name": "Crude oil",
       "quality": 10,
-      "price": 34.445072,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 34,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 10,
@@ -2292,43 +2299,43 @@
       "resourceId": 12,
       "name": "Diesel",
       "quality": 0,
-      "price": 41.682056,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 41.83519,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 12,
       "name": "Diesel",
       "quality": 1,
-      "price": 41.762463,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 42.051304,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 12,
       "name": "Diesel",
       "quality": 2,
-      "price": 41.975063,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 42.018692,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 12,
       "name": "Diesel",
       "quality": 3,
-      "price": 42.443317,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 42.030106,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 12,
       "name": "Diesel",
       "quality": 4,
-      "price": 43.098515,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 42.742867,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 12,
       "name": "Diesel",
       "quality": 5,
-      "price": 43.84023,
-      "observedAt": "2026-12-03T00:00:00Z"
+      "price": 44.25,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 12,
@@ -2362,57 +2369,57 @@
       "resourceId": 23,
       "name": "Displays",
       "quality": 0,
-      "price": 122.72377,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 127.35679,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 23,
       "name": "Displays",
       "quality": 1,
-      "price": 127.40731,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 129.94475,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 23,
       "name": "Displays",
       "quality": 2,
-      "price": 129.30273,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 130.68472,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 23,
       "name": "Displays",
       "quality": 3,
-      "price": 130.8664,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 131.81601,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 23,
       "name": "Displays",
       "quality": 4,
-      "price": 130.80052,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 133.42567,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 23,
       "name": "Displays",
       "quality": 5,
-      "price": 133.15881,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 132,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 23,
       "name": "Displays",
       "quality": 6,
-      "price": 134,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 133.04805,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 23,
       "name": "Displays",
       "quality": 7,
-      "price": 134,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 133,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 23,
@@ -2446,85 +2453,85 @@
       "resourceId": 137,
       "name": "Dough",
       "quality": 0,
-      "price": 113.62683,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 128.47986,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 137,
       "name": "Dough",
       "quality": 1,
-      "price": 114.76333,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 129.81918,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 137,
       "name": "Dough",
       "quality": 2,
-      "price": 115.85305,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 129.91307,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 137,
       "name": "Dough",
       "quality": 3,
-      "price": 117.400215,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 137,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 137,
       "name": "Dough",
       "quality": 4,
-      "price": 125,
-      "observedAt": "2026-12-03T00:00:00Z"
+      "price": 136.39157,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 137,
       "name": "Dough",
       "quality": 5,
-      "price": 132.27325,
-      "observedAt": "2026-12-03T00:00:00Z"
+      "price": 135,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 62,
       "name": "Dress",
       "quality": 0,
-      "price": 22.71233,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 23.234577,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 62,
       "name": "Dress",
       "quality": 1,
-      "price": 22.506859,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 23.565649,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 62,
       "name": "Dress",
       "quality": 2,
-      "price": 23.167048,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 23.753437,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 62,
       "name": "Dress",
       "quality": 3,
-      "price": 23.325163,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 24.27793,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 62,
       "name": "Dress",
       "quality": 4,
-      "price": 23.5,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 24,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 62,
       "name": "Dress",
       "quality": 5,
-      "price": 24.75,
-      "observedAt": "2026-12-02T00:00:00Z"
+      "price": 25.75,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 62,
@@ -2586,15 +2593,15 @@
       "resourceId": 55,
       "name": "Economy car",
       "quality": 0,
-      "price": 2101.6013,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 2230,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 55,
       "name": "Economy car",
       "quality": 1,
-      "price": 2195.1724,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 2221.8699,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 55,
@@ -2642,8 +2649,8 @@
       "resourceId": 53,
       "name": "Economy e-car",
       "quality": 0,
-      "price": 3349.8875,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 3363.4092,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 53,
@@ -2663,8 +2670,8 @@
       "resourceId": 53,
       "name": "Economy e-car",
       "quality": 3,
-      "price": 3410,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 3400,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 53,
@@ -2705,36 +2712,36 @@
       "resourceId": 9,
       "name": "Eggs",
       "quality": 0,
-      "price": 1.2402703,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 1.2333943,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 9,
       "name": "Eggs",
       "quality": 1,
-      "price": 1.2971611,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 1.2695851,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 9,
       "name": "Eggs",
       "quality": 2,
-      "price": 1.3015943,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 1.27734,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 9,
       "name": "Eggs",
       "quality": 3,
-      "price": 1.4,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 1.2772295,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 9,
       "name": "Eggs",
       "quality": 4,
-      "price": 1.4,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 1.3884739,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 9,
@@ -2768,50 +2775,50 @@
       "resourceId": 48,
       "name": "Electric motor",
       "quality": 0,
-      "price": 223.32875,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 223.00345,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 48,
       "name": "Electric motor",
       "quality": 1,
-      "price": 232.51935,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 232,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 48,
       "name": "Electric motor",
       "quality": 2,
-      "price": 234.792,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 234.64525,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 48,
       "name": "Electric motor",
       "quality": 3,
-      "price": 237.55298,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 231.05832,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 48,
       "name": "Electric motor",
       "quality": 4,
-      "price": 260,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 251.99913,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 48,
       "name": "Electric motor",
       "quality": 5,
-      "price": 262.85226,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 258.34387,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 48,
       "name": "Electric motor",
       "quality": 6,
-      "price": 317.4216,
-      "observedAt": "2026-12-03T00:00:00Z"
+      "price": 314,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 48,
@@ -2824,50 +2831,50 @@
       "resourceId": 21,
       "name": "Electronic components",
       "quality": 0,
-      "price": 59.468956,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 60.06718,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 21,
       "name": "Electronic components",
       "quality": 1,
-      "price": 60.14516,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 60.00596,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 21,
       "name": "Electronic components",
       "quality": 2,
-      "price": 60.145805,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 60.310738,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 21,
       "name": "Electronic components",
       "quality": 3,
-      "price": 60.682053,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 60.865173,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 21,
       "name": "Electronic components",
       "quality": 4,
-      "price": 62.16817,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 62.91485,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 21,
       "name": "Electronic components",
       "quality": 5,
-      "price": 62.35265,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 64.99933,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 21,
       "name": "Electronic components",
       "quality": 6,
-      "price": 63.66544,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 66.37604,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 21,
@@ -2894,57 +2901,57 @@
       "resourceId": 32,
       "name": "Electronics research",
       "quality": 0,
-      "price": 245.026,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 247.06978,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 30,
       "name": "Energy research",
       "quality": 0,
-      "price": 194.47284,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 205.93272,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 73,
       "name": "Ethanol",
       "quality": 0,
-      "price": 27.490921,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 27.239338,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 73,
       "name": "Ethanol",
       "quality": 1,
-      "price": 28.792568,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 28.30825,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 73,
       "name": "Ethanol",
       "quality": 2,
-      "price": 29.710526,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 29.262873,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 73,
       "name": "Ethanol",
       "quality": 3,
-      "price": 30.634893,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 30.660387,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 73,
       "name": "Ethanol",
       "quality": 4,
-      "price": 33.482517,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 32.18476,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 73,
       "name": "Ethanol",
       "quality": 5,
-      "price": 34.347088,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 33.781322,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 73,
@@ -2978,50 +2985,50 @@
       "resourceId": 41,
       "name": "Fabric",
       "quality": 0,
-      "price": 4.8224,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 5.2672906,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 41,
       "name": "Fabric",
       "quality": 1,
-      "price": 5.2365823,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 5.46105,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 41,
       "name": "Fabric",
       "quality": 2,
-      "price": 5.345728,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 5.4968038,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 41,
       "name": "Fabric",
       "quality": 3,
-      "price": 5.363552,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 5.4778576,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 41,
       "name": "Fabric",
       "quality": 4,
-      "price": 5.5,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 5.5988283,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 41,
       "name": "Fabric",
       "quality": 5,
-      "price": 5.529822,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 5.5114336,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 41,
       "name": "Fabric",
       "quality": 6,
-      "price": 5.9,
-      "observedAt": "2026-12-03T00:00:00Z"
+      "price": 5.8,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 41,
@@ -3034,64 +3041,64 @@
       "resourceId": 41,
       "name": "Fabric",
       "quality": 10,
-      "price": 9,
-      "observedAt": "2026-12-02T00:00:00Z"
+      "price": 9.4,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 59,
       "name": "Fashion research",
       "quality": 0,
-      "price": 84.35533,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 85.065414,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 80,
       "name": "Flight computer",
       "quality": 0,
-      "price": 4930.3096,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 5130.357,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 80,
       "name": "Flight computer",
       "quality": 1,
-      "price": 5265.3687,
-      "observedAt": "2026-12-03T00:00:00Z"
+      "price": 5174.494,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 80,
       "name": "Flight computer",
       "quality": 2,
-      "price": 5325.1953,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 5064.122,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 80,
       "name": "Flight computer",
       "quality": 3,
-      "price": 5235.035,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 5356.6777,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 80,
       "name": "Flight computer",
       "quality": 4,
-      "price": 5427.857,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 5375,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 80,
       "name": "Flight computer",
       "quality": 5,
-      "price": 5525,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 5405.5557,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 80,
       "name": "Flight computer",
       "quality": 6,
-      "price": 5600,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 5584.1465,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 80,
@@ -3104,43 +3111,43 @@
       "resourceId": 133,
       "name": "Flour",
       "quality": 0,
-      "price": 15.94961,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 15.990406,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 133,
       "name": "Flour",
       "quality": 1,
-      "price": 17.169344,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 16.54061,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 133,
       "name": "Flour",
       "quality": 2,
-      "price": 17.291336,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 16.827679,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 133,
       "name": "Flour",
       "quality": 3,
-      "price": 18.022327,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 17.66041,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 133,
       "name": "Flour",
       "quality": 4,
-      "price": 20.069466,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 21.032114,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 133,
       "name": "Flour",
       "quality": 5,
-      "price": 23.5,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 23.25,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 133,
@@ -3153,8 +3160,8 @@
       "resourceId": 133,
       "name": "Flour",
       "quality": 7,
-      "price": 29.5,
-      "observedAt": "2026-12-03T00:00:00Z"
+      "price": 28.25,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 133,
@@ -3188,36 +3195,36 @@
       "resourceId": 139,
       "name": "Fodder",
       "quality": 0,
-      "price": 10.594211,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 10.507642,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 139,
       "name": "Fodder",
       "quality": 1,
-      "price": 10.6122875,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 10.572378,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 139,
       "name": "Fodder",
       "quality": 2,
-      "price": 11.023394,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 10.720235,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 139,
       "name": "Fodder",
       "quality": 3,
-      "price": 11.032706,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 10.876776,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 139,
       "name": "Fodder",
       "quality": 4,
       "price": 12.6,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 139,
@@ -3265,8 +3272,8 @@
       "resourceId": 127,
       "name": "Frozen pizza",
       "quality": 0,
-      "price": 494.45758,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 480.8504,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 127,
@@ -3307,50 +3314,50 @@
       "resourceId": 77,
       "name": "Fuselage",
       "quality": 0,
-      "price": 2841.1401,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 2907.5845,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 77,
       "name": "Fuselage",
       "quality": 1,
-      "price": 2910.955,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 2923.741,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 77,
       "name": "Fuselage",
       "quality": 2,
-      "price": 2932.9656,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 2915.52,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 77,
       "name": "Fuselage",
       "quality": 3,
-      "price": 2968.6138,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 2962.6628,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 77,
       "name": "Fuselage",
       "quality": 4,
-      "price": 3036.5454,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 3033.7783,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 77,
       "name": "Fuselage",
       "quality": 5,
-      "price": 3069.613,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 3042.265,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 77,
       "name": "Fuselage",
       "quality": 6,
-      "price": 3112,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 3187.6548,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 77,
@@ -3363,8 +3370,8 @@
       "resourceId": 77,
       "name": "Fuselage",
       "quality": 8,
-      "price": 3220,
-      "observedAt": "2026-12-03T00:00:00Z"
+      "price": 3250,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 77,
@@ -3377,43 +3384,43 @@
       "resourceId": 126,
       "name": "Ginger beer",
       "quality": 0,
-      "price": 49.41486,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 49.783558,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 126,
       "name": "Ginger beer",
       "quality": 1,
-      "price": 49.831425,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 49.90701,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 126,
       "name": "Ginger beer",
       "quality": 2,
-      "price": 49.73008,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 49.763557,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 126,
       "name": "Ginger beer",
       "quality": 3,
-      "price": 50.770706,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 50.40322,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 126,
       "name": "Ginger beer",
       "quality": 4,
-      "price": 51.5,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 49.995777,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 126,
       "name": "Ginger beer",
       "quality": 5,
-      "price": 51.613693,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 51,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 126,
@@ -3426,8 +3433,8 @@
       "resourceId": 126,
       "name": "Ginger beer",
       "quality": 7,
-      "price": 62.5,
-      "observedAt": "2026-12-03T00:00:00Z"
+      "price": 61.5,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 126,
@@ -3461,43 +3468,43 @@
       "resourceId": 126,
       "name": "Ginger beer",
       "quality": 12,
-      "price": 91,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 86.5,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 45,
       "name": "Glass",
       "quality": 0,
-      "price": 15.283662,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 14.200149,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 45,
       "name": "Glass",
       "quality": 1,
-      "price": 15.480426,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 14.71316,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 45,
       "name": "Glass",
       "quality": 2,
-      "price": 15.74019,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 14.456707,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 45,
       "name": "Glass",
       "quality": 3,
-      "price": 15.856227,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 15.160946,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 45,
       "name": "Glass",
       "quality": 4,
-      "price": 15.9,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 15.026539,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 45,
@@ -3524,36 +3531,36 @@
       "resourceId": 45,
       "name": "Glass",
       "quality": 12,
-      "price": 15,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 15.5,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 61,
       "name": "Gloves",
       "quality": 0,
-      "price": 19.18621,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 19.242851,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 61,
       "name": "Gloves",
       "quality": 1,
-      "price": 19.366508,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 19.285946,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 61,
       "name": "Gloves",
       "quality": 2,
-      "price": 19.679472,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 19.7,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 61,
       "name": "Gloves",
       "quality": 3,
-      "price": 19.998417,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 19.8,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 61,
@@ -3561,13 +3568,6 @@
       "quality": 4,
       "price": 20.75,
       "observedAt": "2026-12-04T00:00:00Z"
-    },
-    {
-      "resourceId": 61,
-      "name": "Gloves",
-      "quality": 5,
-      "price": 21.475,
-      "observedAt": "2026-11-29T00:00:00Z"
     },
     {
       "resourceId": 61,
@@ -3580,22 +3580,22 @@
       "resourceId": 68,
       "name": "Gold ore",
       "quality": 0,
-      "price": 33.758778,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 34.985332,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 68,
       "name": "Gold ore",
       "quality": 1,
-      "price": 35.19216,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 35.09644,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 68,
       "name": "Gold ore",
       "quality": 2,
-      "price": 37.38504,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 35.16473,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 68,
@@ -3654,60 +3654,67 @@
       "observedAt": "2026-12-03T00:00:00Z"
     },
     {
+      "resourceId": 68,
+      "name": "Gold ore",
+      "quality": 11,
+      "price": 50,
+      "observedAt": "2026-12-06T00:00:00Z"
+    },
+    {
       "resourceId": 69,
       "name": "Golden bars",
       "quality": 0,
-      "price": 6579.778,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 6810.024,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 69,
       "name": "Golden bars",
       "quality": 1,
-      "price": 7234.224,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 6912.073,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 69,
       "name": "Golden bars",
       "quality": 2,
-      "price": 7183.433,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 7115.803,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 69,
       "name": "Golden bars",
       "quality": 3,
-      "price": 7177.1743,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 7254.3804,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 69,
       "name": "Golden bars",
       "quality": 4,
-      "price": 7481.8604,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 7290.7715,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 69,
       "name": "Golden bars",
       "quality": 5,
-      "price": 7380.887,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 7280.698,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 69,
       "name": "Golden bars",
       "quality": 6,
-      "price": 7582.353,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 7317.4546,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 69,
       "name": "Golden bars",
       "quality": 7,
-      "price": 7615.561,
-      "observedAt": "2026-12-03T00:00:00Z"
+      "price": 7474.643,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 69,
@@ -3720,22 +3727,15 @@
       "resourceId": 69,
       "name": "Golden bars",
       "quality": 9,
-      "price": 7950.9614,
-      "observedAt": "2026-12-03T00:00:00Z"
+      "price": 7500,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 69,
       "name": "Golden bars",
       "quality": 10,
-      "price": 8029.9077,
-      "observedAt": "2026-12-03T00:00:00Z"
-    },
-    {
-      "resourceId": 69,
-      "name": "Golden bars",
-      "quality": 11,
-      "price": 10075.367,
-      "observedAt": "2026-11-29T00:00:00Z"
+      "price": 7525,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 69,
@@ -3748,36 +3748,36 @@
       "resourceId": 6,
       "name": "Grain",
       "quality": 0,
-      "price": 0.67186147,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 0.66166836,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 6,
       "name": "Grain",
       "quality": 1,
-      "price": 0.7029394,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 0.698047,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 6,
       "name": "Grain",
       "quality": 2,
-      "price": 0.7617895,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 0.7292797,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 6,
       "name": "Grain",
       "quality": 3,
-      "price": 0.8432734,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 0.7482034,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 6,
       "name": "Grain",
       "quality": 4,
-      "price": 0.8668777,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 0.8,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 6,
@@ -3832,8 +3832,8 @@
       "resourceId": 5,
       "name": "Grapes",
       "quality": 0,
-      "price": 2.8965566,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 2.9065955,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 5,
@@ -3846,8 +3846,8 @@
       "resourceId": 5,
       "name": "Grapes",
       "quality": 2,
-      "price": 3.0122516,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 3.1,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 5,
@@ -3860,8 +3860,8 @@
       "resourceId": 5,
       "name": "Grapes",
       "quality": 4,
-      "price": 3.4455614,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 3.3,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 5,
@@ -3874,8 +3874,8 @@
       "resourceId": 5,
       "name": "Grapes",
       "quality": 6,
-      "price": 5.8,
-      "observedAt": "2026-12-03T00:00:00Z"
+      "price": 8.3,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 5,
@@ -3888,15 +3888,15 @@
       "resourceId": 129,
       "name": "Hamburger",
       "quality": 0,
-      "price": 2191.828,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 2078.4417,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 129,
       "name": "Hamburger",
       "quality": 1,
-      "price": 2033.2787,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 2125.873,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 129,
@@ -3916,8 +3916,8 @@
       "resourceId": 129,
       "name": "Hamburger",
       "quality": 4,
-      "price": 2667.1963,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 2690,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 129,
@@ -3938,7 +3938,7 @@
       "name": "Hamburger",
       "quality": 7,
       "price": 2800,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 129,
@@ -3957,51 +3957,44 @@
     {
       "resourceId": 129,
       "name": "Hamburger",
-      "quality": 11,
-      "price": 4100,
-      "observedAt": "2026-11-29T00:00:00Z"
-    },
-    {
-      "resourceId": 129,
-      "name": "Hamburger",
       "quality": 12,
-      "price": 3742.6758,
-      "observedAt": "2026-12-03T00:00:00Z"
+      "price": 3740,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 64,
       "name": "Handbags",
       "quality": 0,
-      "price": 47.074265,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 46.850334,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 64,
       "name": "Handbags",
       "quality": 1,
-      "price": 48,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 48.5,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 64,
       "name": "Handbags",
       "quality": 2,
-      "price": 47.965347,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 47.47099,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 64,
       "name": "Handbags",
       "quality": 3,
-      "price": 49.62108,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 48.39592,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 64,
       "name": "Handbags",
       "quality": 4,
-      "price": 49.56996,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 48.75,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 64,
@@ -4032,18 +4025,11 @@
       "observedAt": "2026-12-01T00:00:00Z"
     },
     {
-      "resourceId": 64,
-      "name": "Handbags",
-      "quality": 10,
-      "price": 80,
-      "observedAt": "2026-11-29T00:00:00Z"
-    },
-    {
       "resourceId": 87,
       "name": "Heat shield",
       "quality": 0,
-      "price": 461.88165,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 466,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 87,
@@ -4063,15 +4049,15 @@
       "resourceId": 87,
       "name": "Heat shield",
       "quality": 3,
-      "price": 673.4167,
-      "observedAt": "2026-12-03T00:00:00Z"
+      "price": 630,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 87,
       "name": "Heat shield",
       "quality": 4,
-      "price": 756.2857,
-      "observedAt": "2026-12-03T00:00:00Z"
+      "price": 755,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 87,
@@ -4088,74 +4074,67 @@
       "observedAt": "2026-12-02T00:00:00Z"
     },
     {
-      "resourceId": 87,
-      "name": "Heat shield",
-      "quality": 7,
-      "price": 800,
-      "observedAt": "2026-11-29T00:00:00Z"
-    },
-    {
       "resourceId": 79,
       "name": "High grade e-comps",
       "quality": 0,
-      "price": 931.75653,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 903.24554,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 79,
       "name": "High grade e-comps",
       "quality": 1,
-      "price": 936.6929,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 913.9243,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 79,
       "name": "High grade e-comps",
       "quality": 2,
-      "price": 943.63385,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 922.02924,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 79,
       "name": "High grade e-comps",
       "quality": 3,
-      "price": 960.6928,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 917.1127,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 79,
       "name": "High grade e-comps",
       "quality": 4,
-      "price": 967.811,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 930.42706,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 79,
       "name": "High grade e-comps",
       "quality": 5,
-      "price": 983.3689,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 926.44885,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 79,
       "name": "High grade e-comps",
       "quality": 6,
-      "price": 994.4967,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 910,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 79,
       "name": "High grade e-comps",
       "quality": 7,
-      "price": 981.6667,
-      "observedAt": "2026-12-03T00:00:00Z"
+      "price": 969.9552,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 79,
       "name": "High grade e-comps",
       "quality": 8,
-      "price": 1014.85785,
-      "observedAt": "2026-12-03T00:00:00Z"
+      "price": 1018.5673,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 79,
@@ -4182,50 +4161,50 @@
       "resourceId": 88,
       "name": "Ion drive",
       "quality": 0,
-      "price": 11895.495,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 12616.667,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 88,
       "name": "Ion drive",
       "quality": 1,
-      "price": 12233.654,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 12860.825,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 88,
       "name": "Ion drive",
       "quality": 2,
-      "price": 12437.9795,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 12900,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 88,
       "name": "Ion drive",
       "quality": 3,
-      "price": 12697.6,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 12717.991,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 88,
       "name": "Ion drive",
       "quality": 4,
-      "price": 12710.404,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 12917.021,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 88,
       "name": "Ion drive",
       "quality": 5,
-      "price": 12767.26,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 13100,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 88,
       "name": "Ion drive",
       "quality": 6,
-      "price": 13179.667,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 13400,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 88,
@@ -4252,43 +4231,43 @@
       "resourceId": 42,
       "name": "Iron ore",
       "quality": 0,
-      "price": 5.3111143,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 5.4590254,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 42,
       "name": "Iron ore",
       "quality": 1,
-      "price": 5.568391,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 5.6543665,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 42,
       "name": "Iron ore",
       "quality": 2,
-      "price": 5.5904236,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 5.435894,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 42,
       "name": "Iron ore",
       "quality": 3,
-      "price": 5.6753044,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 5.7042184,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 42,
       "name": "Iron ore",
       "quality": 4,
-      "price": 5.7426715,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 5.6054215,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 42,
       "name": "Iron ore",
       "quality": 5,
-      "price": 5.9140863,
-      "observedAt": "2026-12-03T00:00:00Z"
+      "price": 5.8505797,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 42,
@@ -4343,43 +4322,43 @@
       "resourceId": 89,
       "name": "Jet engine",
       "quality": 0,
-      "price": 4948.077,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 4885,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 89,
       "name": "Jet engine",
       "quality": 1,
-      "price": 4988.4375,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 5144.3184,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 89,
       "name": "Jet engine",
       "quality": 2,
-      "price": 5288.3335,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 5171.154,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 89,
       "name": "Jet engine",
       "quality": 3,
-      "price": 5947.9165,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 5217.2246,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 89,
       "name": "Jet engine",
       "quality": 4,
-      "price": 5994.585,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 5839.219,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 89,
       "name": "Jet engine",
       "quality": 5,
-      "price": 6075,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 5875,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 89,
@@ -4427,43 +4406,43 @@
       "resourceId": 26,
       "name": "Laptops",
       "quality": 0,
-      "price": 1202.0112,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 1213.2029,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 26,
       "name": "Laptops",
       "quality": 1,
-      "price": 1204.1177,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 1226.7742,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 26,
       "name": "Laptops",
       "quality": 2,
-      "price": 1213.47,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 1233.1389,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 26,
       "name": "Laptops",
       "quality": 3,
-      "price": 1230.4668,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 1251.0135,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 26,
       "name": "Laptops",
       "quality": 4,
-      "price": 1263.1069,
-      "observedAt": "2026-12-03T00:00:00Z"
+      "price": 1240,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 26,
       "name": "Laptops",
       "quality": 5,
-      "price": 1304.4844,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 1330,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 26,
@@ -4518,8 +4497,8 @@
       "resourceId": 130,
       "name": "Lasagna",
       "quality": 5,
-      "price": 2460,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 2580,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 130,
@@ -4533,14 +4512,7 @@
       "name": "Lasagna",
       "quality": 7,
       "price": 2790,
-      "observedAt": "2026-12-04T00:00:00Z"
-    },
-    {
-      "resourceId": 130,
-      "name": "Lasagna",
-      "quality": 8,
-      "price": 3290,
-      "observedAt": "2026-11-29T00:00:00Z"
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 130,
@@ -4560,92 +4532,92 @@
       "resourceId": 130,
       "name": "Lasagna",
       "quality": 12,
-      "price": 2890,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 2900,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 46,
       "name": "Leather",
       "quality": 0,
-      "price": 26.858374,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 27.641268,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 46,
       "name": "Leather",
       "quality": 1,
-      "price": 27.142097,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 28.428936,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 46,
       "name": "Leather",
       "quality": 2,
-      "price": 28.71597,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 28.908882,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 46,
       "name": "Leather",
       "quality": 3,
-      "price": 29.72479,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 30.743353,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 46,
       "name": "Leather",
       "quality": 4,
-      "price": 29.772003,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 31.99075,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 46,
       "name": "Leather",
       "quality": 5,
-      "price": 30.5,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 32.23686,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 46,
       "name": "Leather",
       "quality": 6,
-      "price": 31.75,
-      "observedAt": "2026-12-03T00:00:00Z"
+      "price": 33.25,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 46,
       "name": "Leather",
       "quality": 7,
-      "price": 31,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 34,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 105,
       "name": "Limestone",
       "quality": 0,
-      "price": 1.7933913,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 1.7614657,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 105,
       "name": "Limestone",
       "quality": 1,
-      "price": 1.6,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 1.7642987,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 105,
       "name": "Limestone",
       "quality": 2,
-      "price": 1.8032656,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 1.78,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 105,
       "name": "Limestone",
       "quality": 3,
-      "price": 1.8702294,
-      "observedAt": "2026-12-03T00:00:00Z"
+      "price": 1.79,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 105,
@@ -4658,15 +4630,15 @@
       "resourceId": 56,
       "name": "Luxury car",
       "quality": 0,
-      "price": 4363.198,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 4374.706,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 56,
       "name": "Luxury car",
       "quality": 1,
-      "price": 4356.552,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 4372.0054,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 56,
@@ -4679,22 +4651,22 @@
       "resourceId": 56,
       "name": "Luxury car",
       "quality": 3,
-      "price": 4410,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 4378.663,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 56,
       "name": "Luxury car",
       "quality": 4,
-      "price": 4428.91,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 4452.0015,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 56,
       "name": "Luxury car",
       "quality": 5,
-      "price": 4463.306,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 4500,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 56,
@@ -4721,8 +4693,8 @@
       "resourceId": 49,
       "name": "Luxury car interior",
       "quality": 0,
-      "price": 975.59644,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 1010,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 49,
@@ -4735,22 +4707,22 @@
       "resourceId": 49,
       "name": "Luxury car interior",
       "quality": 2,
-      "price": 1000,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 1020,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 49,
       "name": "Luxury car interior",
       "quality": 3,
-      "price": 1030,
-      "observedAt": "2026-12-03T00:00:00Z"
+      "price": 1020,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 49,
       "name": "Luxury car interior",
       "quality": 4,
       "price": 1030,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 49,
@@ -4763,8 +4735,8 @@
       "resourceId": 49,
       "name": "Luxury car interior",
       "quality": 6,
-      "price": 1050,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 1040,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 54,
@@ -4784,22 +4756,22 @@
       "resourceId": 54,
       "name": "Luxury e-car",
       "quality": 2,
-      "price": 6452.5,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 6500,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 54,
       "name": "Luxury e-car",
       "quality": 3,
-      "price": 6650,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 6452.451,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 54,
       "name": "Luxury e-car",
       "quality": 4,
-      "price": 6670.161,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 6600,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 54,
@@ -4833,36 +4805,36 @@
       "resourceId": 70,
       "name": "Luxury watch",
       "quality": 1,
-      "price": 785,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 795,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 70,
       "name": "Luxury watch",
       "quality": 2,
-      "price": 801.9097,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 796.625,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 70,
       "name": "Luxury watch",
       "quality": 3,
-      "price": 824.26605,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 805,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 70,
       "name": "Luxury watch",
       "quality": 4,
-      "price": 818.63635,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 804.2655,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 70,
       "name": "Luxury watch",
       "quality": 5,
-      "price": 839.96515,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 818.5714,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 70,
@@ -4889,8 +4861,8 @@
       "resourceId": 113,
       "name": "Materials research",
       "quality": 0,
-      "price": 139.83904,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 143.87343,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 131,
@@ -4951,20 +4923,6 @@
     {
       "resourceId": 131,
       "name": "Meat balls",
-      "quality": 8,
-      "price": 3260,
-      "observedAt": "2026-11-29T00:00:00Z"
-    },
-    {
-      "resourceId": 131,
-      "name": "Meat balls",
-      "quality": 9,
-      "price": 3341.811,
-      "observedAt": "2026-11-29T00:00:00Z"
-    },
-    {
-      "resourceId": 131,
-      "name": "Meat balls",
       "quality": 10,
       "price": 3200,
       "observedAt": "2026-12-04T00:00:00Z"
@@ -4973,43 +4931,43 @@
       "resourceId": 74,
       "name": "Methane",
       "quality": 0,
-      "price": 21.809958,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 21.638514,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 74,
       "name": "Methane",
       "quality": 1,
-      "price": 22.777449,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 22.637941,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 74,
       "name": "Methane",
       "quality": 2,
-      "price": 23.324667,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 23.625092,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 74,
       "name": "Methane",
       "quality": 3,
-      "price": 23.460823,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 24.223413,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 74,
       "name": "Methane",
       "quality": 4,
-      "price": 23.977234,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 24.749989,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 74,
       "name": "Methane",
       "quality": 5,
-      "price": 23.988094,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 25.218367,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 74,
@@ -5036,36 +4994,36 @@
       "resourceId": 117,
       "name": "Milk",
       "quality": 0,
-      "price": 7.0702806,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 7.194117,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 117,
       "name": "Milk",
       "quality": 1,
-      "price": 8.0682335,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 8.090032,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 117,
       "name": "Milk",
       "quality": 2,
-      "price": 8.311215,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 8.388258,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 117,
       "name": "Milk",
       "quality": 3,
-      "price": 9.227343,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 9.151246,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 117,
       "name": "Milk",
       "quality": 4,
-      "price": 9.68629,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 9.926043,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 117,
@@ -5078,15 +5036,15 @@
       "resourceId": 117,
       "name": "Milk",
       "quality": 6,
-      "price": 11.478222,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 10.422222,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 117,
       "name": "Milk",
       "quality": 7,
-      "price": 13.096067,
-      "observedAt": "2026-12-03T00:00:00Z"
+      "price": 13.142102,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 117,
@@ -5106,78 +5064,78 @@
       "resourceId": 117,
       "name": "Milk",
       "quality": 10,
-      "price": 12.509002,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 13.359447,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 117,
       "name": "Milk",
       "quality": 11,
-      "price": 14.783228,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 13.2,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 117,
       "name": "Milk",
       "quality": 12,
-      "price": 17.965096,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 17.5,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 14,
       "name": "Minerals",
       "quality": 0,
-      "price": 12.76434,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 12.868354,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 14,
       "name": "Minerals",
       "quality": 1,
-      "price": 12.8654995,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 13.005166,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 14,
       "name": "Minerals",
       "quality": 2,
-      "price": 12.820709,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 13.101426,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 14,
       "name": "Minerals",
       "quality": 3,
-      "price": 12.895504,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 13.111343,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 14,
       "name": "Minerals",
       "quality": 4,
-      "price": 12.912199,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 13.327539,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 14,
       "name": "Minerals",
       "quality": 5,
-      "price": 13.025466,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 13.408101,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 14,
       "name": "Minerals",
       "quality": 6,
-      "price": 12.9,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 13,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 14,
       "name": "Minerals",
       "quality": 7,
-      "price": 13.542173,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 13.3,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 14,
@@ -5211,36 +5169,36 @@
       "resourceId": 31,
       "name": "Mining research",
       "quality": 0,
-      "price": 210.49095,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 218.36508,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 27,
       "name": "Monitors",
       "quality": 0,
-      "price": 588.489,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 566.3812,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 27,
       "name": "Monitors",
       "quality": 1,
-      "price": 596.73914,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 580,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 27,
       "name": "Monitors",
       "quality": 2,
-      "price": 593.3476,
-      "observedAt": "2026-12-03T00:00:00Z"
+      "price": 582.0483,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 27,
       "name": "Monitors",
       "quality": 3,
-      "price": 596.1059,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 593.61523,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 27,
@@ -5253,8 +5211,8 @@
       "resourceId": 27,
       "name": "Monitors",
       "quality": 5,
-      "price": 610,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 605,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 27,
@@ -5281,36 +5239,36 @@
       "resourceId": 71,
       "name": "Necklace",
       "quality": 0,
-      "price": 1590,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 1583.2051,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 71,
       "name": "Necklace",
       "quality": 1,
-      "price": 1579.661,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 1590,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 71,
       "name": "Necklace",
       "quality": 2,
-      "price": 1588.39,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 1600,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 71,
       "name": "Necklace",
       "quality": 3,
-      "price": 1632.5941,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 1620.8104,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 71,
       "name": "Necklace",
       "quality": 4,
-      "price": 1647.1989,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 1640,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 71,
@@ -5329,13 +5287,6 @@
     {
       "resourceId": 71,
       "name": "Necklace",
-      "quality": 9,
-      "price": 1800,
-      "observedAt": "2026-11-29T00:00:00Z"
-    },
-    {
-      "resourceId": 71,
-      "name": "Necklace",
       "quality": 11,
       "price": 3000,
       "observedAt": "2026-12-03T00:00:00Z"
@@ -5344,50 +5295,50 @@
       "resourceId": 47,
       "name": "On-board computer",
       "quality": 0,
-      "price": 479.09753,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 477.80832,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 47,
       "name": "On-board computer",
       "quality": 1,
-      "price": 481.80487,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 475.1529,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 47,
       "name": "On-board computer",
       "quality": 2,
-      "price": 485.4429,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 477.9142,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 47,
       "name": "On-board computer",
       "quality": 3,
-      "price": 494.99448,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 492.77252,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 47,
       "name": "On-board computer",
       "quality": 4,
-      "price": 528.23114,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 512.49536,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 47,
       "name": "On-board computer",
       "quality": 5,
-      "price": 528.4416,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 524.8698,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 47,
       "name": "On-board computer",
       "quality": 6,
-      "price": 553.0663,
-      "observedAt": "2026-12-03T00:00:00Z"
+      "price": 531.5162,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 47,
@@ -5407,43 +5358,43 @@
       "resourceId": 124,
       "name": "Orange juice",
       "quality": 0,
-      "price": 33.70609,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 33.551735,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 124,
       "name": "Orange juice",
       "quality": 1,
-      "price": 34.464195,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 34.022163,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 124,
       "name": "Orange juice",
       "quality": 2,
-      "price": 35.20701,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 34.35624,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 124,
       "name": "Orange juice",
       "quality": 3,
-      "price": 37.30359,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 35.25,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 124,
       "name": "Orange juice",
       "quality": 4,
-      "price": 39.439842,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 36.053143,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 124,
       "name": "Orange juice",
       "quality": 5,
-      "price": 40.345116,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 41.75,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 124,
@@ -5456,8 +5407,8 @@
       "resourceId": 124,
       "name": "Orange juice",
       "quality": 7,
-      "price": 41.269222,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 44.75,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 124,
@@ -5477,8 +5428,8 @@
       "resourceId": 124,
       "name": "Orange juice",
       "quality": 10,
-      "price": 66.22314,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 66,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 124,
@@ -5491,29 +5442,29 @@
       "resourceId": 124,
       "name": "Orange juice",
       "quality": 12,
-      "price": 72,
-      "observedAt": "2026-12-03T00:00:00Z"
+      "price": 70,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 4,
       "name": "Oranges",
       "quality": 0,
-      "price": 2.598381,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 2.4732578,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 4,
       "name": "Oranges",
       "quality": 1,
-      "price": 2.7630062,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 2.583929,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 4,
       "name": "Oranges",
       "quality": 2,
-      "price": 2.864634,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 2.7391717,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 4,
@@ -5526,8 +5477,8 @@
       "resourceId": 4,
       "name": "Oranges",
       "quality": 4,
-      "price": 3.1272323,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 3.05,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 4,
@@ -5547,15 +5498,8 @@
       "resourceId": 4,
       "name": "Oranges",
       "quality": 7,
-      "price": 4.0571527,
-      "observedAt": "2026-12-03T00:00:00Z"
-    },
-    {
-      "resourceId": 4,
-      "name": "Oranges",
-      "quality": 8,
-      "price": 6.4,
-      "observedAt": "2026-11-29T00:00:00Z"
+      "price": 3.5,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 4,
@@ -5575,8 +5519,8 @@
       "resourceId": 128,
       "name": "Pasta",
       "quality": 0,
-      "price": 66.853004,
-      "observedAt": "2026-12-03T00:00:00Z"
+      "price": 57.28279,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 128,
@@ -5652,36 +5596,36 @@
       "resourceId": 11,
       "name": "Petrol",
       "quality": 0,
-      "price": 41.47018,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 40.76145,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 11,
       "name": "Petrol",
       "quality": 1,
-      "price": 41.518112,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 41.14061,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 11,
       "name": "Petrol",
       "quality": 2,
-      "price": 41.64744,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 41.13766,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 11,
       "name": "Petrol",
       "quality": 3,
-      "price": 41.927338,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 41.592716,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 11,
       "name": "Petrol",
       "quality": 4,
-      "price": 42.576485,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 42.75,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 11,
@@ -5715,15 +5659,15 @@
       "resourceId": 116,
       "name": "Pigs",
       "quality": 0,
-      "price": 42.432945,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 44.598183,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 116,
       "name": "Pigs",
       "quality": 1,
-      "price": 44.711224,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 45.266876,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 116,
@@ -5749,13 +5693,6 @@
     {
       "resourceId": 116,
       "name": "Pigs",
-      "quality": 5,
-      "price": 54,
-      "observedAt": "2026-11-29T00:00:00Z"
-    },
-    {
-      "resourceId": 116,
-      "name": "Pigs",
       "quality": 10,
       "price": 75,
       "observedAt": "2026-12-03T00:00:00Z"
@@ -5764,50 +5701,50 @@
       "resourceId": 108,
       "name": "Planks",
       "quality": 0,
-      "price": 11.2563715,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 10.815189,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 108,
       "name": "Planks",
       "quality": 1,
-      "price": 11.270525,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 10.835655,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 108,
       "name": "Planks",
       "quality": 2,
-      "price": 11.268175,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 10.757508,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 108,
       "name": "Planks",
       "quality": 3,
-      "price": 11.505271,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 10.842221,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 108,
       "name": "Planks",
       "quality": 4,
-      "price": 12.506318,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 10.71742,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 108,
       "name": "Planks",
       "quality": 5,
-      "price": 10.818205,
-      "observedAt": "2026-12-03T00:00:00Z"
+      "price": 11,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 108,
       "name": "Planks",
       "quality": 6,
-      "price": 11.229062,
-      "observedAt": "2026-12-03T00:00:00Z"
+      "price": 11,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 108,
@@ -5820,78 +5757,78 @@
       "resourceId": 29,
       "name": "Plant research",
       "quality": 0,
-      "price": 124.40879,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 124.84948,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 19,
       "name": "Plastic",
       "quality": 0,
-      "price": 12.134372,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 11.833168,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 19,
       "name": "Plastic",
       "quality": 1,
-      "price": 12.51302,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 12.269253,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 19,
       "name": "Plastic",
       "quality": 2,
-      "price": 12.5401125,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 12.4823885,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 19,
       "name": "Plastic",
       "quality": 3,
-      "price": 12.798999,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 12.567945,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 19,
       "name": "Plastic",
       "quality": 4,
-      "price": 13.071728,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 13.262203,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 19,
       "name": "Plastic",
       "quality": 5,
-      "price": 13.31126,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 13.678833,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 19,
       "name": "Plastic",
       "quality": 6,
-      "price": 13.494724,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 13.819725,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 19,
       "name": "Plastic",
       "quality": 7,
-      "price": 13.536064,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 13.919101,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 19,
       "name": "Plastic",
       "quality": 8,
-      "price": 13.2,
-      "observedAt": "2026-12-03T00:00:00Z"
+      "price": 13.4,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 19,
       "name": "Plastic",
       "quality": 9,
-      "price": 13.898648,
-      "observedAt": "2026-12-03T00:00:00Z"
+      "price": 14.8,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 19,
@@ -5911,148 +5848,148 @@
       "resourceId": 1,
       "name": "Power",
       "quality": 0,
-      "price": 0.29065365,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 0.29613653,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 1,
       "name": "Power",
       "quality": 1,
-      "price": 0.2950048,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 0.29762813,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 1,
       "name": "Power",
       "quality": 2,
-      "price": 0.29644307,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 0.29907224,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 1,
       "name": "Power",
       "quality": 3,
-      "price": 0.29787642,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 0.30011368,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 1,
       "name": "Power",
       "quality": 4,
-      "price": 0.29885602,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 0.30182284,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 1,
       "name": "Power",
       "quality": 5,
-      "price": 0.30385154,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 0.3020967,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 1,
       "name": "Power",
       "quality": 6,
-      "price": 0.3041623,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 0.30526435,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 1,
       "name": "Power",
       "quality": 7,
-      "price": 0.30418938,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 0.3033578,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 1,
       "name": "Power",
       "quality": 8,
-      "price": 0.30558267,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 0.29134732,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 1,
       "name": "Power",
       "quality": 9,
-      "price": 0.308671,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 0.30506885,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 1,
       "name": "Power",
       "quality": 10,
-      "price": 0.31424797,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 0.30814373,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 1,
       "name": "Power",
       "quality": 11,
-      "price": 0.31573498,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 0.2975527,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 1,
       "name": "Power",
       "quality": 12,
-      "price": 0.30616072,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 0.3070344,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 20,
       "name": "Processors",
       "quality": 0,
-      "price": 120.06031,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 119.28312,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 20,
       "name": "Processors",
       "quality": 1,
-      "price": 121.63725,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 119.750725,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 20,
       "name": "Processors",
       "quality": 2,
-      "price": 130.11964,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 121.48035,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 20,
       "name": "Processors",
       "quality": 3,
-      "price": 134.85844,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 124.564926,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 20,
       "name": "Processors",
       "quality": 4,
-      "price": 138.8707,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 131.88004,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 20,
       "name": "Processors",
       "quality": 5,
-      "price": 139.98729,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 135.39424,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 20,
       "name": "Processors",
       "quality": 6,
-      "price": 153,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 139.18181,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 20,
       "name": "Processors",
       "quality": 7,
-      "price": 158,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 140.9527,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 20,
@@ -6062,39 +5999,32 @@
       "observedAt": "2026-12-03T00:00:00Z"
     },
     {
-      "resourceId": 20,
-      "name": "Processors",
-      "quality": 9,
-      "price": 160,
-      "observedAt": "2026-11-29T00:00:00Z"
-    },
-    {
       "resourceId": 84,
       "name": "Propellant tank",
       "quality": 0,
-      "price": 9979.179,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 10300,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 84,
       "name": "Propellant tank",
       "quality": 1,
-      "price": 10600,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 10132.223,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 84,
       "name": "Propellant tank",
       "quality": 2,
-      "price": 10277.022,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 10476.023,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 84,
       "name": "Propellant tank",
       "quality": 3,
-      "price": 10741.135,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 10465.518,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 84,
@@ -6107,15 +6037,15 @@
       "resourceId": 84,
       "name": "Propellant tank",
       "quality": 5,
-      "price": 11219.648,
-      "observedAt": "2026-12-03T00:00:00Z"
+      "price": 10800,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 84,
       "name": "Propellant tank",
       "quality": 6,
-      "price": 11760.529,
-      "observedAt": "2026-12-03T00:00:00Z"
+      "price": 11800,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 84,
@@ -6128,8 +6058,8 @@
       "resourceId": 146,
       "name": "Pumpkin",
       "quality": 0,
-      "price": 8.552952,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 8.8,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 146,
@@ -6149,8 +6079,8 @@
       "resourceId": 146,
       "name": "Pumpkin",
       "quality": 3,
-      "price": 8.780663,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 8.702912,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 146,
@@ -6184,8 +6114,8 @@
       "resourceId": 146,
       "name": "Pumpkin",
       "quality": 9,
-      "price": 11.9,
-      "observedAt": "2026-12-03T00:00:00Z"
+      "price": 10.1,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 146,
@@ -6212,8 +6142,8 @@
       "resourceId": 149,
       "name": "Pumpkin soup",
       "quality": 1,
-      "price": 925.1127,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 870,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 149,
@@ -6226,8 +6156,8 @@
       "resourceId": 149,
       "name": "Pumpkin soup",
       "quality": 3,
-      "price": 860,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 868.1295,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 149,
@@ -6240,8 +6170,8 @@
       "resourceId": 149,
       "name": "Pumpkin soup",
       "quality": 5,
-      "price": 955,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 885,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 149,
@@ -6282,43 +6212,43 @@
       "resourceId": 149,
       "name": "Pumpkin soup",
       "quality": 12,
-      "price": 1490,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 1450,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 98,
       "name": "Quadcopter",
       "quality": 0,
-      "price": 877.1918,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 885,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 98,
       "name": "Quadcopter",
       "quality": 1,
-      "price": 893.98535,
-      "observedAt": "2026-12-03T00:00:00Z"
+      "price": 894.5402,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 98,
       "name": "Quadcopter",
       "quality": 2,
-      "price": 892.4965,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 889.6308,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 98,
       "name": "Quadcopter",
       "quality": 3,
-      "price": 889.9343,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 900.38605,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 98,
       "name": "Quadcopter",
       "quality": 4,
-      "price": 906.80804,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 921.4912,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 98,
@@ -6340,6 +6270,13 @@
       "quality": 7,
       "price": 970,
       "observedAt": "2026-12-02T00:00:00Z"
+    },
+    {
+      "resourceId": 98,
+      "name": "Quadcopter",
+      "quality": 8,
+      "price": 1020,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 98,
@@ -6373,106 +6310,106 @@
       "resourceId": 145,
       "name": "Recipes",
       "quality": 0,
-      "price": 146.19096,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 142.47539,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 101,
       "name": "Reinforced concrete",
       "quality": 0,
-      "price": 211.93118,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 212.4436,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 101,
       "name": "Reinforced concrete",
       "quality": 1,
-      "price": 211.17815,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 211.91559,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 101,
       "name": "Reinforced concrete",
       "quality": 2,
-      "price": 213.03754,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 212.36603,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 101,
       "name": "Reinforced concrete",
       "quality": 3,
-      "price": 213.76411,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 213.46758,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 101,
       "name": "Reinforced concrete",
       "quality": 4,
-      "price": 215.36917,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 214.40746,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 101,
       "name": "Reinforced concrete",
       "quality": 5,
-      "price": 210.95866,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 214.80923,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 114,
       "name": "Robots",
       "quality": 0,
-      "price": 624.3395,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 740.53345,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 114,
       "name": "Robots",
       "quality": 1,
-      "price": 964.92,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 903.3333,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 114,
       "name": "Robots",
       "quality": 2,
-      "price": 960,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 909.951,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 114,
       "name": "Robots",
       "quality": 3,
-      "price": 963.21136,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 918.0362,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 114,
       "name": "Robots",
       "quality": 4,
-      "price": 970,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 917.1446,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 114,
       "name": "Robots",
       "quality": 5,
-      "price": 998.557,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 995,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 114,
       "name": "Robots",
       "quality": 6,
-      "price": 1270,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 1281.25,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 114,
       "name": "Robots",
       "quality": 7,
-      "price": 1350,
-      "observedAt": "2026-12-03T00:00:00Z"
+      "price": 1297.1428,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 114,
@@ -6485,78 +6422,64 @@
       "resourceId": 114,
       "name": "Robots",
       "quality": 10,
-      "price": 1800,
-      "observedAt": "2026-12-01T00:00:00Z"
-    },
-    {
-      "resourceId": 114,
-      "name": "Robots",
-      "quality": 12,
-      "price": 2930,
-      "observedAt": "2026-11-29T00:00:00Z"
+      "price": 1990,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 86,
       "name": "Rocket engine",
       "quality": 0,
-      "price": 11578.378,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 11363.637,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 86,
       "name": "Rocket engine",
       "quality": 1,
-      "price": 11725,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 11700,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 86,
       "name": "Rocket engine",
       "quality": 2,
-      "price": 11859.551,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 11890.477,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 86,
       "name": "Rocket engine",
       "quality": 3,
-      "price": 12105.154,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 11800,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 86,
       "name": "Rocket engine",
       "quality": 4,
-      "price": 12284.615,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 12401.01,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 86,
       "name": "Rocket engine",
       "quality": 5,
-      "price": 12600,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 12530.9795,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 86,
       "name": "Rocket engine",
       "quality": 6,
-      "price": 12500,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 13015.909,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 86,
       "name": "Rocket engine",
       "quality": 7,
-      "price": 12800,
-      "observedAt": "2026-11-29T00:00:00Z"
-    },
-    {
-      "resourceId": 86,
-      "name": "Rocket engine",
-      "quality": 8,
-      "price": 12500,
-      "observedAt": "2026-11-29T00:00:00Z"
+      "price": 14171.591,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 86,
@@ -6576,43 +6499,43 @@
       "resourceId": 83,
       "name": "Rocket fuel",
       "quality": 0,
-      "price": 34.444363,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 33.814068,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 83,
       "name": "Rocket fuel",
       "quality": 1,
-      "price": 36.551018,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 35.83782,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 83,
       "name": "Rocket fuel",
       "quality": 2,
-      "price": 35.86556,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 36.87485,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 83,
       "name": "Rocket fuel",
       "quality": 3,
-      "price": 37.694798,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 37.231422,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 83,
       "name": "Rocket fuel",
       "quality": 4,
-      "price": 38.156887,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 37.528996,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 83,
       "name": "Rocket fuel",
       "quality": 5,
-      "price": 38.5,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 38.25,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 83,
@@ -6620,13 +6543,6 @@
       "quality": 6,
       "price": 38.5,
       "observedAt": "2026-12-03T00:00:00Z"
-    },
-    {
-      "resourceId": 83,
-      "name": "Rocket fuel",
-      "quality": 7,
-      "price": 40,
-      "observedAt": "2026-11-29T00:00:00Z"
     },
     {
       "resourceId": 83,
@@ -6639,8 +6555,8 @@
       "resourceId": 142,
       "name": "Salad",
       "quality": 0,
-      "price": 747.616,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 725,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 142,
@@ -6667,29 +6583,29 @@
       "resourceId": 142,
       "name": "Salad",
       "quality": 4,
-      "price": 870.7602,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 885.7098,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 142,
       "name": "Salad",
       "quality": 5,
-      "price": 909.9061,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 903.59644,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 142,
       "name": "Salad",
       "quality": 6,
-      "price": 940.0233,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 915,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 142,
       "name": "Salad",
       "quality": 7,
-      "price": 970,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 925,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 142,
@@ -6709,8 +6625,8 @@
       "resourceId": 142,
       "name": "Salad",
       "quality": 10,
-      "price": 1000,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 975,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 142,
@@ -6723,15 +6639,15 @@
       "resourceId": 142,
       "name": "Salad",
       "quality": 12,
-      "price": 1070,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 1030,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 143,
       "name": "Samosa",
       "quality": 0,
-      "price": 688.46936,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 675,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 143,
@@ -6751,57 +6667,57 @@
       "resourceId": 143,
       "name": "Samosa",
       "quality": 3,
-      "price": 791.9849,
-      "observedAt": "2026-12-03T00:00:00Z"
+      "price": 700,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 143,
       "name": "Samosa",
       "quality": 4,
-      "price": 781.9157,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 737.30975,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 143,
       "name": "Samosa",
       "quality": 5,
-      "price": 829.05176,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 776.5027,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 143,
       "name": "Samosa",
       "quality": 6,
-      "price": 856.65826,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 819.1446,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 143,
       "name": "Samosa",
       "quality": 7,
-      "price": 863.9286,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 840,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 143,
       "name": "Samosa",
       "quality": 8,
-      "price": 870,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 855,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 143,
       "name": "Samosa",
       "quality": 10,
-      "price": 965,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 875,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 143,
       "name": "Samosa",
       "quality": 11,
-      "price": 975.24817,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 980,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 143,
@@ -6814,36 +6730,36 @@
       "resourceId": 44,
       "name": "Sand",
       "quality": 0,
-      "price": 1.3722973,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 1.3372239,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 44,
       "name": "Sand",
       "quality": 1,
-      "price": 1.384358,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 1.3552897,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 44,
       "name": "Sand",
       "quality": 2,
-      "price": 1.3770345,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 1.3652368,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 44,
       "name": "Sand",
       "quality": 3,
-      "price": 1.396373,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 1.3768771,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 44,
       "name": "Sand",
       "quality": 4,
-      "price": 1.4222921,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 1.3846297,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 44,
@@ -6856,8 +6772,8 @@
       "resourceId": 44,
       "name": "Sand",
       "quality": 6,
-      "price": 1.44,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 1.4733241,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 44,
@@ -6867,18 +6783,25 @@
       "observedAt": "2026-12-03T00:00:00Z"
     },
     {
+      "resourceId": 44,
+      "name": "Sand",
+      "quality": 10,
+      "price": 1.43,
+      "observedAt": "2026-12-06T00:00:00Z"
+    },
+    {
       "resourceId": 138,
       "name": "Sauce",
       "quality": 0,
-      "price": 1220,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 1296.1498,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 138,
       "name": "Sauce",
       "quality": 1,
-      "price": 1369.4186,
-      "observedAt": "2026-12-02T00:00:00Z"
+      "price": 1317.1428,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 138,
@@ -6891,15 +6814,15 @@
       "resourceId": 138,
       "name": "Sauce",
       "quality": 3,
-      "price": 1466.3265,
-      "observedAt": "2026-12-03T00:00:00Z"
+      "price": 1429.697,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 138,
       "name": "Sauce",
       "quality": 4,
-      "price": 1480,
-      "observedAt": "2026-12-03T00:00:00Z"
+      "price": 1470,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 138,
@@ -6919,36 +6842,36 @@
       "resourceId": 8,
       "name": "Sausages",
       "quality": 0,
-      "price": 11.835144,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 11.83362,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 8,
       "name": "Sausages",
       "quality": 1,
-      "price": 11.884486,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 11.949951,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 8,
       "name": "Sausages",
       "quality": 2,
-      "price": 12.014303,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 12.122703,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 8,
       "name": "Sausages",
       "quality": 3,
-      "price": 12.191399,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 12.193501,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 8,
       "name": "Sausages",
       "quality": 4,
-      "price": 13,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 12.7,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 8,
@@ -6975,50 +6898,50 @@
       "resourceId": 66,
       "name": "Seeds",
       "quality": 0,
-      "price": 0.30685398,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 0.31491145,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 66,
       "name": "Seeds",
       "quality": 1,
-      "price": 0.32288527,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 0.33067295,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 66,
       "name": "Seeds",
       "quality": 2,
-      "price": 0.32020953,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 0.33228996,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 66,
       "name": "Seeds",
       "quality": 3,
-      "price": 0.3316552,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 0.33679888,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 66,
       "name": "Seeds",
       "quality": 4,
-      "price": 0.33796784,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 0.33634222,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 66,
       "name": "Seeds",
       "quality": 5,
-      "price": 0.3484654,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 0.33876595,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 66,
       "name": "Seeds",
       "quality": 6,
-      "price": 0.32,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 0.35770553,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 66,
@@ -7031,8 +6954,8 @@
       "resourceId": 66,
       "name": "Seeds",
       "quality": 8,
-      "price": 0.47243363,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 0.44290668,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 66,
@@ -7059,64 +6982,64 @@
       "resourceId": 66,
       "name": "Seeds",
       "quality": 12,
-      "price": 0.505,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 0.49638942,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 16,
       "name": "Silicon",
       "quality": 0,
-      "price": 9.099071,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 9.201613,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 16,
       "name": "Silicon",
       "quality": 1,
-      "price": 9.207431,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 9.320966,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 16,
       "name": "Silicon",
       "quality": 2,
-      "price": 9.388015,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 9.309475,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 16,
       "name": "Silicon",
       "quality": 3,
-      "price": 9.413752,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 9.422108,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 16,
       "name": "Silicon",
       "quality": 4,
-      "price": 9.508367,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 9.578558,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 16,
       "name": "Silicon",
       "quality": 5,
-      "price": 9.659063,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 9.613672,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 16,
       "name": "Silicon",
       "quality": 6,
-      "price": 9.7,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 9.644192,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 16,
       "name": "Silicon",
       "quality": 7,
-      "price": 9.6,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 9.7,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 16,
@@ -7143,43 +7066,43 @@
       "resourceId": 16,
       "name": "Silicon",
       "quality": 12,
-      "price": 9.9,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 9.724345,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 24,
       "name": "Smart phones",
       "quality": 0,
-      "price": 618.3005,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 613.98456,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 24,
       "name": "Smart phones",
       "quality": 1,
-      "price": 618.52484,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 619.12585,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 24,
       "name": "Smart phones",
       "quality": 2,
-      "price": 625.01953,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 621.0804,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 24,
       "name": "Smart phones",
       "quality": 3,
-      "price": 645.9876,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 629.3577,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 24,
       "name": "Smart phones",
       "quality": 4,
-      "price": 652.6343,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 645,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 24,
@@ -7192,15 +7115,15 @@
       "resourceId": 24,
       "name": "Smart phones",
       "quality": 6,
-      "price": 690,
-      "observedAt": "2026-12-03T00:00:00Z"
+      "price": 665,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 24,
       "name": "Smart phones",
       "quality": 7,
-      "price": 666.04266,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 670,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 24,
@@ -7213,36 +7136,36 @@
       "resourceId": 65,
       "name": "Sneakers",
       "quality": 0,
-      "price": 13.937249,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 13.829826,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 65,
       "name": "Sneakers",
       "quality": 1,
-      "price": 14,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 13.83421,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 65,
       "name": "Sneakers",
       "quality": 2,
-      "price": 14.040692,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 14.000468,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 65,
       "name": "Sneakers",
       "quality": 3,
-      "price": 14.398903,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 13.5,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 65,
       "name": "Sneakers",
       "quality": 4,
-      "price": 14.906039,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 14.8,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 65,
@@ -7276,8 +7199,8 @@
       "resourceId": 65,
       "name": "Sneakers",
       "quality": 10,
-      "price": 16.214956,
-      "observedAt": "2026-12-02T00:00:00Z"
+      "price": 16.9,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 65,
@@ -7290,50 +7213,50 @@
       "resourceId": 65,
       "name": "Sneakers",
       "quality": 12,
-      "price": 17.152855,
-      "observedAt": "2026-12-03T00:00:00Z"
+      "price": 17,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 35,
       "name": "Software",
       "quality": 0,
-      "price": 114.94549,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 106.55656,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 85,
       "name": "Solid fuel booster",
       "quality": 0,
-      "price": 7599.375,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 7865,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 85,
       "name": "Solid fuel booster",
       "quality": 1,
-      "price": 7550,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 8750,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 85,
       "name": "Solid fuel booster",
       "quality": 2,
-      "price": 8587.5,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 8750,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 85,
       "name": "Solid fuel booster",
       "quality": 3,
-      "price": 8612.083,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 10000,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 85,
       "name": "Solid fuel booster",
       "quality": 4,
-      "price": 8935.714,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 10000,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 85,
@@ -7367,43 +7290,43 @@
       "resourceId": 7,
       "name": "Steak",
       "quality": 0,
-      "price": 41.26556,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 40.85182,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 7,
       "name": "Steak",
       "quality": 1,
-      "price": 41.493504,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 40.762417,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 7,
       "name": "Steak",
       "quality": 2,
-      "price": 42.865852,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 42.097595,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 7,
       "name": "Steak",
       "quality": 3,
-      "price": 47.982433,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 42.5,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 7,
       "name": "Steak",
       "quality": 4,
-      "price": 49.491173,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 43.609203,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 7,
       "name": "Steak",
       "quality": 5,
-      "price": 53,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 47.25,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 7,
@@ -7416,8 +7339,8 @@
       "resourceId": 7,
       "name": "Steak",
       "quality": 7,
-      "price": 57,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 52,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 7,
@@ -7425,13 +7348,6 @@
       "quality": 8,
       "price": 60.5,
       "observedAt": "2026-12-03T00:00:00Z"
-    },
-    {
-      "resourceId": 7,
-      "name": "Steak",
-      "quality": 10,
-      "price": 54.50472,
-      "observedAt": "2026-11-29T00:00:00Z"
     },
     {
       "resourceId": 7,
@@ -7444,50 +7360,50 @@
       "resourceId": 43,
       "name": "Steel",
       "quality": 0,
-      "price": 12.737481,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 12.716608,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 43,
       "name": "Steel",
       "quality": 1,
-      "price": 12.761227,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 12.782656,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 43,
       "name": "Steel",
       "quality": 2,
-      "price": 12.795459,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 12.889816,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 43,
       "name": "Steel",
       "quality": 3,
-      "price": 12.967035,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 13.039454,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 43,
       "name": "Steel",
       "quality": 4,
-      "price": 13.065474,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 13.145706,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 43,
       "name": "Steel",
       "quality": 5,
-      "price": 13.165926,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 13.249251,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 43,
       "name": "Steel",
       "quality": 6,
-      "price": 13.85873,
-      "observedAt": "2026-12-03T00:00:00Z"
+      "price": 14,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 43,
@@ -7514,8 +7430,8 @@
       "resourceId": 63,
       "name": "Stiletto Heel",
       "quality": 1,
-      "price": 33.25,
-      "observedAt": "2026-12-02T00:00:00Z"
+      "price": 34.5,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 63,
@@ -7553,53 +7469,46 @@
       "observedAt": "2026-12-03T00:00:00Z"
     },
     {
-      "resourceId": 63,
-      "name": "Stiletto Heel",
-      "quality": 8,
-      "price": 45,
-      "observedAt": "2026-11-29T00:00:00Z"
-    },
-    {
       "resourceId": 135,
       "name": "Sugar",
       "quality": 0,
-      "price": 17.458069,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 18.002062,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 135,
       "name": "Sugar",
       "quality": 1,
-      "price": 17.781036,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 18.169565,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 135,
       "name": "Sugar",
       "quality": 2,
-      "price": 17.947386,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 18.42522,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 135,
       "name": "Sugar",
       "quality": 3,
-      "price": 18.038193,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 18.649137,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 135,
       "name": "Sugar",
       "quality": 4,
-      "price": 18.419645,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 18.628685,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 135,
       "name": "Sugar",
       "quality": 5,
-      "price": 19.347618,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 18.729326,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 135,
@@ -7614,6 +7523,13 @@
       "quality": 7,
       "price": 25,
       "observedAt": "2026-12-03T00:00:00Z"
+    },
+    {
+      "resourceId": 135,
+      "name": "Sugar",
+      "quality": 8,
+      "price": 23,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 135,
@@ -7640,43 +7556,43 @@
       "resourceId": 72,
       "name": "Sugarcane",
       "quality": 0,
-      "price": 1.6497931,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 1.6828663,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 72,
       "name": "Sugarcane",
       "quality": 1,
-      "price": 1.7404813,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 1.7081397,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 72,
       "name": "Sugarcane",
       "quality": 2,
-      "price": 1.7927599,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 1.7790956,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 72,
       "name": "Sugarcane",
       "quality": 3,
-      "price": 1.8149413,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 1.7900863,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 72,
       "name": "Sugarcane",
       "quality": 4,
-      "price": 1.979361,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 1.95,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 72,
       "name": "Sugarcane",
       "quality": 5,
-      "price": 1.99,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 1.955135,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 72,
@@ -7703,29 +7619,29 @@
       "resourceId": 25,
       "name": "Tablets",
       "quality": 0,
-      "price": 791.39874,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 790.3832,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 25,
       "name": "Tablets",
       "quality": 1,
-      "price": 788.28503,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 791.8472,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 25,
       "name": "Tablets",
       "quality": 2,
-      "price": 790.8585,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 788.15967,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 25,
       "name": "Tablets",
       "quality": 3,
-      "price": 803.13196,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 801.1503,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 25,
@@ -7745,8 +7661,8 @@
       "resourceId": 25,
       "name": "Tablets",
       "quality": 6,
-      "price": 850,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 865,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 25,
@@ -7759,8 +7675,8 @@
       "resourceId": 25,
       "name": "Tablets",
       "quality": 8,
-      "price": 867.95355,
-      "observedAt": "2026-12-02T00:00:00Z"
+      "price": 890,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 28,
@@ -7794,15 +7710,15 @@
       "resourceId": 28,
       "name": "Televisions",
       "quality": 4,
-      "price": 988.4686,
-      "observedAt": "2026-12-03T00:00:00Z"
+      "price": 1000,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 28,
       "name": "Televisions",
       "quality": 5,
-      "price": 991,
-      "observedAt": "2026-12-03T00:00:00Z"
+      "price": 1010,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 28,
@@ -7822,162 +7738,162 @@
       "resourceId": 110,
       "name": "Tools",
       "quality": 0,
-      "price": 204.79974,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 216.2049,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 110,
       "name": "Tools",
       "quality": 1,
-      "price": 204.95305,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 238.10344,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 110,
       "name": "Tools",
       "quality": 2,
-      "price": 206.94893,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 209.72717,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 110,
       "name": "Tools",
       "quality": 3,
-      "price": 208.6408,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 213.4133,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 110,
       "name": "Tools",
       "quality": 4,
-      "price": 210.43669,
-      "observedAt": "2026-12-03T00:00:00Z"
+      "price": 208.35066,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 110,
       "name": "Tools",
       "quality": 5,
-      "price": 212,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 217.51952,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 110,
       "name": "Tools",
       "quality": 6,
       "price": 210,
-      "observedAt": "2026-12-03T00:00:00Z"
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 13,
       "name": "Transport",
       "quality": 0,
-      "price": 0.44195712,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 0.43446663,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 150,
       "name": "Tree",
       "quality": 0,
-      "price": 469.57715,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 466.53836,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 150,
       "name": "Tree",
       "quality": 1,
-      "price": 1159.8254,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 1149.9635,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 150,
       "name": "Tree",
       "quality": 2,
-      "price": 2459.9866,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 2020.5876,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 150,
       "name": "Tree",
       "quality": 3,
-      "price": 4659.5073,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 3801.0823,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 150,
       "name": "Tree",
       "quality": 4,
-      "price": 7290.4404,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 5828.5527,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 150,
       "name": "Tree",
       "quality": 5,
-      "price": 11524.549,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 10029.016,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 150,
       "name": "Tree",
       "quality": 6,
-      "price": 19252.951,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 17630.318,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 150,
       "name": "Tree",
       "quality": 7,
-      "price": 33347.824,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 27790.477,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 150,
       "name": "Tree",
       "quality": 8,
-      "price": 77172.76,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 70094.59,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 150,
       "name": "Tree",
       "quality": 9,
-      "price": 172469.08,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 142271.31,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 150,
       "name": "Tree",
       "quality": 10,
-      "price": 323583.34,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 253400,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 150,
       "name": "Tree",
       "quality": 11,
-      "price": 682212.1,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 572200,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 150,
       "name": "Tree",
       "quality": 12,
-      "price": 1296500,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 1029464.3,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 57,
       "name": "Truck",
       "quality": 0,
-      "price": 5528.2607,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 5575.7354,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 57,
       "name": "Truck",
       "quality": 1,
-      "price": 5573.1885,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 5598.6113,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 57,
@@ -7990,15 +7906,15 @@
       "resourceId": 57,
       "name": "Truck",
       "quality": 3,
-      "price": 5655.039,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 5685.4165,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 57,
       "name": "Truck",
       "quality": 4,
-      "price": 5750,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 5825,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 57,
@@ -8011,8 +7927,8 @@
       "resourceId": 57,
       "name": "Truck",
       "quality": 6,
-      "price": 6000,
-      "observedAt": "2026-12-03T00:00:00Z"
+      "price": 6025,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 57,
@@ -8025,50 +7941,50 @@
       "resourceId": 60,
       "name": "Underwear",
       "quality": 0,
-      "price": 6.3272567,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 6.5304084,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 60,
       "name": "Underwear",
       "quality": 1,
-      "price": 6.5484295,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 6.774462,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 60,
       "name": "Underwear",
       "quality": 2,
-      "price": 6.628141,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 6.655903,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 60,
       "name": "Underwear",
       "quality": 3,
-      "price": 6.8428955,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 7.0152483,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 60,
       "name": "Underwear",
       "quality": 4,
-      "price": 7.3,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 7.2104287,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 60,
       "name": "Underwear",
       "quality": 5,
-      "price": 7.788356,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 7.512,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 60,
       "name": "Underwear",
       "quality": 6,
-      "price": 8,
-      "observedAt": "2026-12-03T00:00:00Z"
+      "price": 7.8,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 60,
@@ -8095,50 +8011,50 @@
       "resourceId": 141,
       "name": "Vegetable oil",
       "quality": 0,
-      "price": 34.94205,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 36.352802,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 141,
       "name": "Vegetable oil",
       "quality": 1,
-      "price": 44.4326,
-      "observedAt": "2026-12-03T00:00:00Z"
+      "price": 43.354813,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 141,
       "name": "Vegetable oil",
       "quality": 2,
-      "price": 50.78657,
-      "observedAt": "2026-12-03T00:00:00Z"
+      "price": 48.86748,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 141,
       "name": "Vegetable oil",
       "quality": 3,
-      "price": 50.776688,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 50.631824,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 141,
       "name": "Vegetable oil",
       "quality": 4,
-      "price": 53.544437,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 54.038033,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 141,
       "name": "Vegetable oil",
       "quality": 5,
       "price": 59,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 141,
       "name": "Vegetable oil",
       "quality": 6,
       "price": 61,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 141,
@@ -8151,8 +8067,8 @@
       "resourceId": 141,
       "name": "Vegetable oil",
       "quality": 9,
-      "price": 66.266556,
-      "observedAt": "2026-12-03T00:00:00Z"
+      "price": 71.5,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 141,
@@ -8172,64 +8088,64 @@
       "resourceId": 141,
       "name": "Vegetable oil",
       "quality": 12,
-      "price": 123,
-      "observedAt": "2026-12-01T00:00:00Z"
+      "price": 123.58159,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 120,
       "name": "Vegetables",
       "quality": 0,
-      "price": 2.5941715,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 2.6726797,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 120,
       "name": "Vegetables",
       "quality": 1,
-      "price": 2.7773714,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 2.7486286,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 120,
       "name": "Vegetables",
       "quality": 2,
-      "price": 2.9172208,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 2.8058896,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 120,
       "name": "Vegetables",
       "quality": 3,
-      "price": 3.0803454,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 3.1424499,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 120,
       "name": "Vegetables",
       "quality": 4,
-      "price": 3.2321575,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 3.2,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 120,
       "name": "Vegetables",
       "quality": 5,
-      "price": 3.290857,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 3.2322426,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 120,
       "name": "Vegetables",
       "quality": 6,
       "price": 3.35,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 120,
       "name": "Vegetables",
       "quality": 7,
-      "price": 3.700254,
-      "observedAt": "2026-12-03T00:00:00Z"
+      "price": 3.7,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 120,
@@ -8242,8 +8158,8 @@
       "resourceId": 120,
       "name": "Vegetables",
       "quality": 9,
-      "price": 5.5,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 5.3,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 120,
@@ -8263,85 +8179,85 @@
       "resourceId": 2,
       "name": "Water",
       "quality": 0,
-      "price": 0.37523115,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 0.37774822,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 2,
       "name": "Water",
       "quality": 1,
-      "price": 0.3839247,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 0.38279235,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 2,
       "name": "Water",
       "quality": 2,
-      "price": 0.38905525,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 0.38680986,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 2,
       "name": "Water",
       "quality": 3,
-      "price": 0.39932442,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 0.39965615,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 2,
       "name": "Water",
       "quality": 4,
-      "price": 0.42631397,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 0.41745964,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 2,
       "name": "Water",
       "quality": 5,
-      "price": 0.47063193,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 0.43911052,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 2,
       "name": "Water",
       "quality": 6,
-      "price": 0.6080442,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 0.60904974,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 2,
       "name": "Water",
       "quality": 7,
-      "price": 0.6320798,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 0.616215,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 2,
       "name": "Water",
       "quality": 8,
-      "price": 0.6468769,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 0.619923,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 2,
       "name": "Water",
       "quality": 9,
-      "price": 0.65217686,
-      "observedAt": "2026-12-03T00:00:00Z"
+      "price": 0.64,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 2,
       "name": "Water",
       "quality": 10,
-      "price": 0.66,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 0.63940215,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 2,
       "name": "Water",
       "quality": 11,
-      "price": 0.74,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 0.64737225,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 2,
@@ -8354,43 +8270,43 @@
       "resourceId": 109,
       "name": "Windows",
       "quality": 0,
-      "price": 114.45911,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 113.57187,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 109,
       "name": "Windows",
       "quality": 1,
-      "price": 113.853836,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 114.97915,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 109,
       "name": "Windows",
       "quality": 2,
-      "price": 115.70746,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 113.24523,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 109,
       "name": "Windows",
       "quality": 3,
-      "price": 115.61397,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 114.7198,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 109,
       "name": "Windows",
       "quality": 4,
-      "price": 116.002625,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 115.45729,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 109,
       "name": "Windows",
       "quality": 5,
-      "price": 115,
-      "observedAt": "2026-12-02T00:00:00Z"
+      "price": 116,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 109,
@@ -8404,49 +8320,49 @@
       "name": "Windows",
       "quality": 8,
       "price": 120,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 78,
       "name": "Wing",
       "quality": 0,
-      "price": 2243.8005,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 2140,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 78,
       "name": "Wing",
       "quality": 1,
-      "price": 2343.125,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 2270,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 78,
       "name": "Wing",
       "quality": 2,
-      "price": 2353.2153,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 2263.5483,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 78,
       "name": "Wing",
       "quality": 3,
-      "price": 2400,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 2445.1128,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 78,
       "name": "Wing",
       "quality": 4,
-      "price": 2445.366,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 2480,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 78,
       "name": "Wing",
       "quality": 5,
-      "price": 2490,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 2470,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 78,
@@ -8459,8 +8375,8 @@
       "resourceId": 78,
       "name": "Wing",
       "quality": 7,
-      "price": 2487.5374,
-      "observedAt": "2026-12-03T00:00:00Z"
+      "price": 2570,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 78,
@@ -8480,8 +8396,8 @@
       "resourceId": 78,
       "name": "Wing",
       "quality": 10,
-      "price": 2670,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 2650,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 148,
@@ -8515,29 +8431,29 @@
       "resourceId": 106,
       "name": "Wood",
       "quality": 0,
-      "price": 4.576187,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 4.4441957,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 106,
       "name": "Wood",
       "quality": 1,
-      "price": 4.696245,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 4.5956173,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 106,
       "name": "Wood",
       "quality": 2,
-      "price": 4.7317095,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 4.5880766,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 106,
       "name": "Wood",
       "quality": 3,
-      "price": 4.998614,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 4.6504407,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 106,
@@ -8571,15 +8487,15 @@
       "resourceId": 67,
       "name": "Xmas crackers",
       "quality": 0,
-      "price": 13.987665,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 13.539499,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 67,
       "name": "Xmas crackers",
       "quality": 1,
-      "price": 13.946577,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 13.7,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 67,
@@ -8592,8 +8508,8 @@
       "resourceId": 67,
       "name": "Xmas crackers",
       "quality": 3,
-      "price": 14.38705,
-      "observedAt": "2026-12-03T00:00:00Z"
+      "price": 13.5,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 67,
@@ -8627,8 +8543,8 @@
       "resourceId": 67,
       "name": "Xmas crackers",
       "quality": 8,
-      "price": 14.402676,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 14.2,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 67,
@@ -8648,36 +8564,36 @@
       "resourceId": 144,
       "name": "Xmas ornament",
       "quality": 0,
-      "price": 19.677105,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 18.487867,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 144,
       "name": "Xmas ornament",
       "quality": 1,
-      "price": 19.514002,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 18.632013,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 144,
       "name": "Xmas ornament",
       "quality": 2,
-      "price": 20.012877,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 18.733572,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 144,
       "name": "Xmas ornament",
       "quality": 3,
-      "price": 19.62762,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 18.756136,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 144,
       "name": "Xmas ornament",
       "quality": 4,
-      "price": 19.926485,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 18.73156,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 144,
@@ -8690,8 +8606,8 @@
       "resourceId": 144,
       "name": "Xmas ornament",
       "quality": 6,
-      "price": 22.75,
-      "observedAt": "2026-12-04T00:00:00Z"
+      "price": 20,
+      "observedAt": "2026-12-06T00:00:00Z"
     },
     {
       "resourceId": 144,
